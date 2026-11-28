@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T18:18:13Z",
+"updated": "2026-11-28T23:39:21Z",
 "sources": {
 "emploi-public.ma": {
 "ok": true,
@@ -11,7 +11,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 37
+"count": 43
 },
 "dreamjob.ma": {
 "ok": false,
@@ -20,6 +20,92 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "غرفة الصناعة التقليدية لجهة الداخلة وادي الذهب: مباراة لتوظيف تقني من الدرجة الثالثة تخصص تدبير المقاولات، آخر أجل هو 11 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"الداخلة"
+],
+"posts": null,
+"deadline": "2026-12-11",
+"exam": null,
+"published": "2026-11-29",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23910",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "لائحة بأسماء المرشحات والمترشحين المدعويين لاجتياز الاختبارات العملية - تخصص التربية البدنية والرياضية",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-11-28",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23909",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "غرفة التجارة والصناعة والخدمات لجهة درعة تافيلالت: مباراة توظيف 2 متصرفين من الدرجة الثاانية. آخر أجل للترشيح هو 11 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2026-12-11",
+"exam": null,
+"published": "2026-11-28",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23908",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "المندوبية العامة لإدارة السجون وإعادة الإدماج: اللوائح الأولية لمرشحي مباريات لتوظيف 348 منصب في درجات مراقب السجون وقائد السجون مساعد",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-11-28",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23907",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "غرفة التجارة والصناعة والخدمات لجهة درعة تافيلالت: مباراة توظيف 1 متصرف من الدرجة الثالثة. آخر أجل للترشيح هو 11 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2026-12-11",
+"exam": null,
+"published": "2026-11-28",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23906",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "جامعة الغرف المغربية للتجارة والصناعة والخدمات: مباراة توظيف 4 متصرفين من الدرجة الثانية في عدة تخصصات، آخر أجل هو 11 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2026-12-11",
+"exam": null,
+"published": "2026-11-28",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23905",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "المديرية العامة للوقاية المدنية: المرشحين المدعوين لاجتياز الاختبارات الرياضية لمباراة ولوج سلك التكوين الأساسي الخاص بالتلاميذ الضباط - 40 منصب",
