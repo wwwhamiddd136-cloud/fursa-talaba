@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T23:39:21Z",
+"updated": "2026-11-29T00:18:18Z",
 "sources": {
 "emploi-public.ma": {
 "ok": true,
@@ -20,6 +20,22 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "غرفة الصناعة التقليدية لجهة الداخلة وادي الذهب: مباراة لتوظيف متصرف من الدرجة الثالثة تخصص القانون أو علم الاجتماع، آخر أجل هو 11 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"الداخلة"
+],
+"posts": null,
+"deadline": "2026-12-11",
+"exam": null,
+"published": "2026-11-29",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23911",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "غرفة الصناعة التقليدية لجهة الداخلة وادي الذهب: مباراة لتوظيف تقني من الدرجة الثالثة تخصص تدبير المقاولات، آخر أجل هو 11 دجنبر 2026",
@@ -239,20 +255,6 @@
 "published": "2026-11-26",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23895",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المندوبية السامية للتخطيط: مرشحي مباراة توظيف 11 متصرفا من الدرجة الثانية تخصص الاحصاء والاقتصاد التطبيقي ليوم 29 نونبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-11-29",
-"exam": null,
-"published": "2026-11-26",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23894",
 "lang": "ar"
 },
 {
@@ -2876,15 +2878,15 @@
 },
 {
 "type": "concours",
-"title": "Maitre de conférences à la Faculté des sciences appliquées à Ouarzazate spécialité Informatique 1 jours restants Université Ibn Zohr - Agadir Annonce 1 poste Limite de dépôt : 29 Novembre 2026 Date du concours : 8 Décembre 2026 Maitre de conférences à la Fac.d'Economie et de Gestion de Taroudant Spécialité Mathématiques appliquéess 1 jours restants Université Ibn Zohr - Agadir Annonce 1 poste Limite de dépôt : 29 Novembre 2026 Date du concours : 8 Décembre 2026 Maîtres de Conférences en Médecine et Pharmacie session 10 Décembre 2026 à la Faculté de Médecine et Pharmacie Tanger 1 jours restants Université Abdelmalek Essaâdi - Tétouan Annonce 17 poste Limite de dépôt : 29 Novembre 2026 - 16:30 Maitre de conférence au profit de la Faculté de Médecine et de Pharmacie Beni Mellal 1 jours restants Université Hassan II - Casablanca Annonce 2 poste Limite de dépôt : 29 Novembre 2026 - 16:30 Date du concours : 10 Décembre 2026 Créer une alerte",
-"title_ar": "",
-"org": "Université Ibn Zohr - Agadir",
+"title": "Technicien de 4ème grade - echelle 8 2 jours restants Province de Boulemane Annonce 4 poste Limite de dépôt : 30 Novembre 2026 - 16:30 Date du concours : 20 Décembre 2026 Technicien de 4ème grade - echelle 8 2 jours restants Province de Boulemane Annonce 3 poste Limite de dépôt : 30 Novembre 2026 - 16:30 Date du concours : 27 Décembre 2026 Technicien de 4ème grade - echelle 8 2 jours restants Province de Boulemane Annonce 8 poste Limite de dépôt : 30 Novembre 2026 - 16:30 Date du concours : 27 Décembre 2026 Architecte 2 jours restants Agence urbaine d'Oued Eddahab Aouserd Annonce 1 poste Limite de dépôt : 30 Novembre 2026 - 16:30 Créer une alerte",
+"title_ar": "تقني من الدرجة الرابعة",
+"org": "Province de Boulemane",
 "cities": [],
-"posts": 2,
-"deadline": "2026-11-29",
-"exam": "2026-12-10",
+"posts": 1,
+"deadline": "2026-11-30",
+"exam": null,
 "source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/08b09353-5bd4-41ea-a636-890ac5fc5896"
+"url": "https://www.emploi-public.ma/fr/concours/details/d565309c-3507-4e51-8e97-51382c5c8f37"
 },
 {
 "type": "concours",
