@@ -1,9 +1,10 @@
 {
-"updated": "2026-11-30T18:18:47Z",
+"updated": "2026-11-30T22:28:55Z",
 "sources": {
 "emploi-public.ma": {
-"ok": true,
-"count": 550
+"ok": false,
+"count": 19,
+"error": "<urlopen error timed out>"
 },
 "stage.ma": {
 "ok": true,
@@ -11,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 45
+"count": 47
 },
 "dreamjob.ma": {
 "ok": false,
@@ -20,6 +21,34 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "مجموعة المعهد العالي للتجارة وإدارة المقاولات: مباريات توظيف 4 أساتذة محاضرين و2 متصرفين من الدرجة الثانية والثالثة، آخر أجل 14 دجنبر",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-11-30",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23917",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "الوكالة المغربية لمكافحة المنشطات: مباريات توظيف 6 مناصب في درجات وتخصصات مختلفة، آخر أجل للترشيح هو 14 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2026-12-14",
+"exam": null,
+"published": "2026-11-30",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23916",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "صندوق الإيداع والتدبير: الترشيح لتوظيف 4 مناصب في عدة تخصصات. الترشيح قبل 7 و10 دجنبر 2026",
