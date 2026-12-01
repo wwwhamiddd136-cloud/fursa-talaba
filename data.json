@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T18:18:22Z",
+"updated": "2026-12-01T23:11:24Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 50
+"count": 52
 },
 "dreamjob.ma": {
 "ok": false,
@@ -21,6 +21,38 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "المجالس الإقليمية لجهة الرباط سلا القنيطرة: مباريات مشتركة لتوظيف أطباء عامين وممرضي وتقنيي الصحة من الدرجة الأولى - 26 منصب",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط",
+"سلا",
+"القنيطرة"
+],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-01",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23922",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "المندوبية العامة لإدارة السجون وإعادة الإدماج: اللوائح النهائية لمرشحي مباريات لتوظيف 348 منصب في درجات مراقب السجون وقائد السجون مساعد",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-01",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23921",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "وزارة الصحة والحماية الاجتماعية: مبارة لتوظيف 439 منصب من أطر هيئة الممرضين وتقنيي الصحة، آخر أجل هو 18 دجنبر 2026",
