@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-02T00:18:24Z",
+"updated": "2026-12-02T06:18:24Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
-"count": 19,
+"count": 18,
 "error": "<urlopen error timed out>"
 },
 "stage.ma": {
