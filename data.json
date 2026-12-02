@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T23:11:24Z",
+"updated": "2026-12-02T00:18:24Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 52
+"count": 45
 },
 "dreamjob.ma": {
 "ok": false,
@@ -2786,20 +2786,6 @@
 },
 {
 "type": "concours",
-"title": "بنك المغرب: مباريات توظيف 5 مناصب في عدة درجات وتخصصات. آخر أجل للترشيح هو 21، 30 نونبر و2 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-02",
-"exam": null,
-"published": "2026-11-18",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23869",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل: مباريات التبريز للتربية والتكوين -دورة 2027- 240 منصب",
 "title_ar": "",
 "org": "",
@@ -2810,92 +2796,6 @@
 "published": "2026-11-17",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23866",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "جامعة سيدي محمد بن عبد الله بفاس: مباراة توظيف أطر إدارية وتقني - 13 منصبا. آخر أجل للترشيح هو 02 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"فاس"
-],
-"posts": null,
-"deadline": "2026-12-02",
-"exam": null,
-"published": "2026-11-17",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23864",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 32 منصبا في عدة تخصصات. آخر أجل للترشيح هو 28 نونبر و2 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-02",
-"exam": null,
-"published": "2026-11-16",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23857",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "وزارة العدل: مبارة توظيف 30 محررا قضائيا من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 2 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-02",
-"exam": null,
-"published": "2026-11-14",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23845",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "وزارة العدل: مباراة لتوظيف 30 منتدبا قضائيا من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 2 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-02",
-"exam": null,
-"published": "2026-11-14",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23844",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "وزارة العدل: مبارة توظيف 90 محررا قضائيا من الدرجة الرابعة في عدة تخصصات. آخر أجل للترشيح هو 02 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-02",
-"exam": null,
-"published": "2026-11-13",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23843",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "وزارة العدل: مباراة توظيف 100 منتدبا قضائيا من الدرجة الثانية - سلم 11 في عدة تخصصات، آخر هو 2 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-02",
-"exam": null,
-"published": "2026-11-13",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23842",
 "lang": "ar"
 },
 {
@@ -3033,18 +2933,6 @@
 "exam": "2027-01-17",
 "source": "emploi-public.ma",
 "url": "https://www.emploi-public.ma/fr/concours/details/452b86be-aaab-4f8d-aa06-cf054908b8ca"
-},
-{
-"type": "concours",
-"title": "Chargé des Applications Informatiques 1 jours restants Fonds hassan II pour le developpement économique et social Annonce Dépôt en ligne 1 poste Limite de dépôt : 1 Décembre 2026 - 16:00 Maître de conférences grade A - echelle 11 1 jours restants Université Sidi Mohamed Ben Abdellah -Fès- Annonce 4 poste Limite de dépôt : 1 Décembre 2026 - 16:30 Date du concours : 9 Décembre 2026 Technicien de 4ème grade - echelle 8 1 jours restants Institut Marocain de Normalisation Annonce 1 poste Limite de dépôt : 1 Décembre 2026 - 16:30 Date du concours : 5 Décembre 2026 Expert en évaluation et en développement de projet miniers ( rang directeur) 1 jours restants Office National des Hydrocarbures et des Mines Annonce 1 poste Limite de dépôt : 1 Décembre 2026 - 16:30 Créer une alerte",
-"title_ar": "",
-"org": "Fonds hassan II pour le developpement économique et social",
-"cities": [],
-"posts": 1,
-"deadline": "2026-12-01",
-"exam": null,
-"source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/b050a3cb-668c-48a2-8d68-3f313c988930"
 },
 {
 "type": "concours",
