@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T18:18:25Z",
+"updated": "2026-12-03T00:18:23Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 46
+"count": 48
 },
 "dreamjob.ma": {
 "ok": false,
@@ -21,6 +21,66 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "المجالس الإقليمية لجهة كلميم واد نون: مباريات مشتركة لتوظيف أطباء عامين وأطباء بيطريين وتقنيي الصحة من الدرجة الأولى - 24 منصب",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-03",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23928",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "المركز الاستشفائي الجامعي محمد السادس بوجدة: مباراة توظيف 81 منصبا من طبيب وصيادلة وممرضين وتقنيي الصحة، آخر أجل هو 17 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"وجدة"
+],
+"posts": null,
+"deadline": "2026-12-17",
+"exam": null,
+"published": "2026-12-02",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23927",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "جامعة ابن زهر - أكادير: مباراة توظيف أطر إدارية وتقنية - 5 مناصب. الترشيح قبل 18 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"أكادير"
+],
+"posts": null,
+"deadline": "2026-12-18",
+"exam": null,
+"published": "2026-12-02",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23926",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "تقديم الطعون الخاصة بمباراة ولوج سلك تكوين الاطر المختصة دورة دجنبر2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-02",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23925",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "لوائح المترشحين المقبولين لاجتياز الاختبارات الكتابية لمباريات ولوج سلك تكوين الأطر المختصة بالمراكز الجهوية لمهن التربية والتكوين - دورة دجنبر 2026",
@@ -2307,20 +2367,6 @@
 "lang": "ar"
 },
 {
-"type": "concours",
-"title": "الوكالة المغربية للأدوية والمنتجات الصحية: مباريات توظيف 18 منصبا من درجات وتخصصات مختلفة. آخر أجل هو 3 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-03",
-"exam": null,
-"published": "2026-11-19",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23871",
-"lang": "ar"
-},
-{
 "type": "stage",
 "title": "Stage community manager en club de padel",
 "title_ar": "",
@@ -2828,20 +2874,6 @@
 },
 {
 "type": "concours",
-"title": "قطاع الفلاحة: إلغاء مباراة توظيف 38 متصرفا من الدرجة الثانية في عدة تخصصات ليوم 6 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-06",
-"exam": null,
-"published": "2026-11-03",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23787",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "Attaché de justice - Echelle 10",
 "title_ar": "",
 "org": "Conseil Supérieur du Pouvoir Judiciaire",
@@ -2995,54 +3027,6 @@
 "exam": "2027-02-14",
 "source": "emploi-public.ma",
 "url": "https://www.emploi-public.ma/fr/concours/details/06f2df84-0753-47a3-95b9-4aa040df8c72"
-},
-{
-"type": "concours",
-"title": "Rédacteur Judiciaire 4ème grade - Echelle 8",
-"title_ar": "محرر من الدرجة الرابعة - السلم 8",
-"org": "Ministère de la justice",
-"cities": [],
-"posts": 90,
-"deadline": "2026-12-02",
-"exam": "2027-01-31",
-"source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/b7f02f9d-4b66-4dcd-8365-f3b1001009c1"
-},
-{
-"type": "concours",
-"title": "Rédacteur Judiciaire 3ème grade - Echelle 9",
-"title_ar": "محرر من الدرجة الثالثة - السلم 9",
-"org": "Ministère de la justice",
-"cities": [],
-"posts": 30,
-"deadline": "2026-12-02",
-"exam": "2027-01-31",
-"source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/f13bac44-60cc-4ed5-897a-905111afbeb2"
-},
-{
-"type": "concours",
-"title": "Commissaire Judiciaire 3ème grade - Echelle 10",
-"title_ar": "",
-"org": "Ministère de la justice",
-"cities": [],
-"posts": 30,
-"deadline": "2026-12-02",
-"exam": "2027-01-17",
-"source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/bc819c35-294c-4f6e-bcb7-6ab471454c51"
-},
-{
-"type": "concours",
-"title": "Commissaire Judiciaire 2ème grade - Echelle 11",
-"title_ar": "",
-"org": "Ministère de la justice",
-"cities": [],
-"posts": 100,
-"deadline": "2026-12-02",
-"exam": "2027-01-31",
-"source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/965c72f0-c5df-4a41-abe8-19287fb24ac2"
 },
 {
 "type": "concours",
