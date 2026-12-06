@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T00:18:23Z",
+"updated": "2026-12-06T02:19:16Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -15,9 +15,8 @@
 "count": 45
 },
 "dreamjob.ma": {
-"ok": false,
-"count": 112,
-"error": "dreamjob feed error: <HTTPError 403: 'Forbidden'>"
+"ok": true,
+"count": 113
 }
 },
 "items": [
@@ -52,6 +51,94 @@
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23934",
 "lang": "ar"
+},
+{
+"type": "emploi",
+"title": "APM Terminals lance une grande campagne de recrutement de 11 profils en ingénierie portuaire",
+"title_ar": "",
+"org": "",
+"cities": [
+"طنجة",
+"تطوان"
+],
+"published": "2026-12-05",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/apm-terminals-lance-une-grande-campagne-de-recrutement-de-11-profils-en-ingenierie-portuaire/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "LCI Éducation recrute des enseignants vacataires et un responsable scolarité à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-05",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/lci-education-recrute-des-enseignants-vacataires-et-un-responsable-scolarite-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "PROMAN Maroc recrute des assistants techniques francophones en support télécom à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-05",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/proman-maroc-recrute-des-assistants-techniques-francophones-en-support-telecom-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Coface recrute 3 profils en assurance-crédit et analyse financière à Casablanca et Tanger",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"طنجة"
+],
+"published": "2026-12-05",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/coface-recrute-3-profils-en-assurance-credit-et-analyse-financiere-a-casablanca-et-tanger/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Yazaki lance une campagne de recrutement de 3 profils en achats, maintenance et logistique",
+"title_ar": "",
+"org": "",
+"cities": [
+"طنجة",
+"القنيطرة"
+],
+"published": "2026-12-05",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/yazaki-lance-une-campagne-de-recrutement-de-3-profils-en-achats-maintenance-et-logistique/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Yutong lance une campagne de recrutement de 3 profils après-vente à Rabat et Tanger",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط",
+"طنجة"
+],
+"published": "2026-12-05",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/yutong-lance-une-campagne-de-recrutement-de-3-profils-apres-vente-a-rabat-et-tanger/",
+"kind": ""
 },
 {
 "type": "concours",
@@ -1828,84 +1915,6 @@
 "deadline": null,
 "source": "dreamjob.ma",
 "url": "https://www.dreamjob.ma/emploi/9-offres-demploi-chez-aptiv-a-tanger-en-qualite-finance-achats-et-maintenance/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "15 postes de vendeurs, managers et stagiaires à pourvoir chez Decathlon dans 7 villes",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط",
-"مراكش",
-"طنجة",
-"أكادير",
-"تطوان",
-"القنيطرة"
-],
-"published": "2026-11-30",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/15-postes-de-vendeurs-managers-et-stagiaires-a-pourvoir-chez-decathlon-dans-7-villes/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement Groupe ISCAE 2026 (7 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط"
-],
-"published": "2026-11-30",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-groupe-iscae-2026-7-postes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Casanet recrute 2 profils en ingénierie systèmes et gestion grands comptes à Rabat",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"published": "2026-11-30",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/casanet-recrute-2-profils-en-ingenierie-systemes-et-gestion-grands-comptes-a-rabat/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Logicat & Evccat recrute 8 commerciaux en CDI à Casablanca et Meknès",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"مكناس"
-],
-"published": "2026-11-30",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/logicat-evccat-recrute-8-commerciaux-en-cdi-a-casablanca-et-meknes/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement Bank Al Maghrib 2026 (2 Postes à Rabat)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"published": "2026-11-30",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-bank-al-maghrib-2026-2-postes-a-rabat/",
 "kind": ""
 },
 {
