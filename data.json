@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T20:24:29Z",
+"updated": "2026-12-06T00:18:23Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 46
+"count": 45
 },
 "dreamjob.ma": {
 "ok": false,
@@ -21,6 +21,38 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 14 منصبا في عدة تخصصات. آخر أجل للترشيح هو 17، 19 و21 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2026-12-21",
+"exam": null,
+"published": "2026-12-05",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23935",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية: مباريات توظيف 7 مناصب في عدة تخصصات وفي عدة مدن. آخر أجل هو 18 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"مراكش",
+"طنجة",
+"الحسيمة"
+],
+"posts": null,
+"deadline": "2026-12-18",
+"exam": null,
+"published": "2026-12-05",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23934",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "وزارة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة: مباريات توظيف 65 منصب في عدة درجات وتخصصات، آخر أجل هو 18 دجنبر",
@@ -35,24 +67,6 @@
 "published": "2026-12-04",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23933",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المجموعة الصحية الترابية طنجة - تطوان - الحسيمة: مرشحي مباراة توظيف 328 منصبا في عدة درجات وتخصصات ليوم 6 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة",
-"تطوان",
-"الحسيمة"
-],
-"posts": null,
-"deadline": "2026-12-06",
-"exam": null,
-"published": "2026-12-04",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23932",
 "lang": "ar"
 },
 {
@@ -1295,20 +1309,6 @@
 },
 {
 "type": "concours",
-"title": "المندوبية العامة لإدارة السجون وإعادة الإدماج: اللوائح النهائية لمرشحي مباريات لتوظيف 348 منصب في درجات مراقب السجون وقائد السجون مساعد",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-12-01",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23921",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "وزارة الصحة والحماية الاجتماعية: مبارة لتوظيف 439 منصب من أطر هيئة الممرضين وتقنيي الصحة، آخر أجل هو 18 دجنبر 2026",
 "title_ar": "",
 "org": "",
@@ -2235,22 +2235,6 @@
 "published": "2026-11-24",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23886",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "جامعة ابن طفيل - القنيطرة: مباراة توظيف 3 متصرفين من الدرجتين الثنية والثالثة في عدة تخصصات. الترشيح قبل 6 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"القنيطرة"
-],
-"posts": null,
-"deadline": "2026-12-06",
-"exam": null,
-"published": "2026-11-24",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23884",
 "lang": "ar"
 },
 {
