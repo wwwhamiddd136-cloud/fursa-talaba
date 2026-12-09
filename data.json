@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T18:18:38Z",
+"updated": "2026-12-09T00:18:21Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,14 +12,45 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 60
+"count": 62
 },
 "dreamjob.ma": {
-"ok": true,
-"count": 117
+"ok": false,
+"count": 117,
+"error": "dreamjob feed error: <HTTPError 403: 'Forbidden'>"
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "جماعة مشور القصبة - عمالة مراكش: مباراة لتوظيف 23 في درجات وتخصصات مختلة في عدة تخصصات، آخر أجل هو 25 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"مراكش"
+],
+"posts": null,
+"deadline": "2026-12-25",
+"exam": null,
+"published": "2026-12-09",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23954",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "جماعات إقليم بولمان: مباريات توظيف 1 ممرض، 1 تقني الدرجة الثالثة و28 تقني الدرجة الرابعة. آخر أجل هو 21، 23،30 و31 دجنبر 2026 و 8 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2026-12-31",
+"exam": null,
+"published": "2026-12-08",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23953",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "المجالس الإقليمية لجهة مراكش - آسفي: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 105 منصب",
@@ -55,7 +86,7 @@
 },
 {
 "type": "concours",
-"title": "المختبر العمومي للتجارب والدراسات: مباراة توظيف 06 مناصب في عدة تخصصات. آخر أجل للترشيح هو 17 دجنبر 2026",
+"title": "المختبر العمومي للتجارب والدراسات: مباراة توظيف 6 مناصب في عدة تخصصات. آخر أجل للترشيح هو 17 دجنبر 2026",
 "title_ar": "",
 "org": "",
 "cities": [],
