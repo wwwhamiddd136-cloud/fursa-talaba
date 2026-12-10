@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T20:46:16Z",
+"updated": "2026-12-10T00:18:22Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 65
+"count": 64
 },
 "dreamjob.ma": {
 "ok": false,
@@ -21,6 +21,34 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "المجالس الإقليمية لجهة سوس ماسة: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 83 منصب",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-10",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23959",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "جماعات ترابية: مباريات توظيف 3 مهندسي الدولة من الدرجة الأولى، 1 ممرض من الدرجة الأولى، 25 تقنيا من الدرجة الثالثة و18 تقنيا من الدرجة الرابعة. آخر أج",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-09",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23958",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "مجموعة التهيئة العمران: مباريات توظيف 07 مناصب في عدة تخصصات. آخر أجل للترشيح هو 11، 12، 19 و24 دجنبر 2026",
@@ -2326,20 +2354,6 @@
 },
 {
 "type": "concours",
-"title": "صندوق الإيداع والتدبير: الترشيح لتوظيف 4 مناصب في عدة تخصصات. الترشيح قبل 7 و10 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-10",
-"exam": null,
-"published": "2026-11-30",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23915",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "وزارة الصحة والحماية الاجتماعية: مباراة توظيف 74 طبيب عام من الدرجة الأولى. آخر أجل للترشيح هو 18 دجنبر 2026",
 "title_ar": "",
 "org": "",
@@ -2452,20 +2466,6 @@
 "published": "2026-11-28",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23905",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المديرية العامة للوقاية المدنية: المرشحين المدعوين لاجتياز الاختبارات الرياضية لمباراة ولوج سلك التكوين الأساسي الخاص بالتلاميذ الضباط - 40 منصب",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-11-28",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23903",
 "lang": "ar"
 },
 {
@@ -2679,22 +2679,6 @@
 "published": "2026-11-24",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23886",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "جامعة القاضي عياض - مراكش: مباراة توظيف 2 متصرفين من الدرجة الثانية والثالثة. الترشيح قبل 10 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"مراكش"
-],
-"posts": null,
-"deadline": "2026-12-10",
-"exam": null,
-"published": "2026-11-23",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23883",
 "lang": "ar"
 },
 {
