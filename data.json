@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T06:18:23Z",
+"updated": "2026-12-10T09:31:56Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -15,9 +15,8 @@
 "count": 64
 },
 "dreamjob.ma": {
-"ok": false,
-"count": 117,
-"error": "dreamjob feed error: <HTTPError 403: 'Forbidden'>"
+"ok": true,
+"count": 117
 }
 },
 "items": [
@@ -34,6 +33,141 @@
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23959",
 "lang": "ar"
+},
+{
+"type": "concours",
+"title": "Liste des Convoqués aux Épreuves Orales Concours Taalim 2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"أكادير",
+"وجدة"
+],
+"published": "2026-12-10",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/liste-convoques-oral-concours-taalim-novembre-2026/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Concentrix recrute 33 profils en relation client à Rabat, Casablanca, Marrakech, Agadir et Fès",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"فاس",
+"أكادير"
+],
+"published": "2026-12-10",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/concentrix-recrute-plusieurs-profils/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Fondation Arrawaj recrute des Chargés de Portefeuille et Chefs d’Agence (Tout le Maroc)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط"
+],
+"published": "2026-12-10",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-plusieurs-profils-tout-le-maroc/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "wolouj.men.gov.ma التسجيل في مباراة التعليم 2027/2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"فاس",
+"مكناس",
+"طنجة",
+"أكادير",
+"وجدة",
+"تطوان",
+"القنيطرة",
+"المحمدية"
+],
+"published": "2026-12-10",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/alwadifa/woulouj-men-gov-ma/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Tawdif.men.gov.ma التسجيل في مباراة التعليم 2027/2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"فاس",
+"مكناس",
+"طنجة",
+"أكادير",
+"وجدة",
+"تطوان",
+"القنيطرة",
+"المحمدية"
+],
+"published": "2026-12-10",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/alwadifa/tawdif-men-gov-ma/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "لوائح المدعوين لاجتياز الاختبارات الشفوية لمباراة التعليم دورة نونبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"published": "2026-12-10",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/liste-des-convoques-oral-concours-taalim-novembre-2026/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "نتائج كتابي مباراة التعليم دورة نونبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"published": "2026-12-10",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/resultats-ecrit-concours-taalim-novembre-2026/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "الأكاديميات الجهوية للتربية والتكوين: المواقع الرسمية والمقرات في 12 جهة",
+"title_ar": "",
+"org": "",
+"cities": [],
+"published": "2026-12-10",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/alwadifa/sites-web-academies-regionales/",
+"kind": ""
 },
 {
 "type": "concours",
@@ -106,6 +240,29 @@
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23954",
 "lang": "ar"
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Ministère de la Santé 2027 (686 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"فاس",
+"أكادير",
+"وجدة",
+"تطوان",
+"بني ملال",
+"العيون",
+"الداخلة"
+],
+"published": "2026-12-09",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-ministere-de-la-sante-2027-686-postes/",
+"kind": ""
 },
 {
 "type": "emploi",
@@ -239,24 +396,6 @@
 "deadline": null,
 "source": "dreamjob.ma",
 "url": "https://www.dreamjob.ma/emploi/offres-demploi-au-jardin-majorelle-a-marrakech-pour-2-charges-des-achats-experimentes/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Liste des Convoqués aux Épreuves Orales Concours Taalim 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط",
-"مراكش",
-"أكادير",
-"وجدة"
-],
-"published": "2026-12-09",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/liste-convoques-oral-concours-taalim-novembre-2026/",
 "kind": ""
 },
 {
@@ -540,30 +679,6 @@
 "deadline": null,
 "source": "dreamjob.ma",
 "url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-charges-portefeuille-nador/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "لوائح المدعوين لاجتياز الاختبارات الشفوية لمباراة التعليم دورة نونبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-09",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/liste-des-convoques-oral-concours-taalim-novembre-2026/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "نتائج كتابي مباراة التعليم دورة نونبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-09",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/resultats-ecrit-concours-taalim-novembre-2026/",
 "kind": ""
 },
 {
@@ -1640,24 +1755,6 @@
 },
 {
 "type": "emploi",
-"title": "Concentrix recrute 33 profils en relation client à Rabat, Casablanca, Marrakech, Agadir et Fès",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط",
-"مراكش",
-"فاس",
-"أكادير"
-],
-"published": "2026-12-07",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/concentrix-recrute-plusieurs-profils/",
-"kind": ""
-},
-{
-"type": "emploi",
 "title": "Fez Smart Factory (FSF) recrute Plusieurs Profils à Fès",
 "title_ar": "",
 "org": "",
@@ -1696,21 +1793,6 @@
 "deadline": null,
 "source": "dreamjob.ma",
 "url": "https://www.dreamjob.ma/emploi/entreprise-industrielle-renforce-ses-equipes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Fondation Arrawaj recrute des Chargés de Portefeuille et Chefs d’Agence (Tout le Maroc)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط"
-],
-"published": "2026-12-07",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-plusieurs-profils-tout-le-maroc/",
 "kind": ""
 },
 {
@@ -2103,66 +2185,6 @@
 "deadline": null,
 "source": "dreamjob.ma",
 "url": "https://www.dreamjob.ma/emploi/mci-sante-animale-embauche-des-responsables-assurance-qualite-experimentes-en-pharmacie-veterinaire-a-mohammedia/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Roche recrute 2 profils en marketing pharmaceutique et diagnostic à Casablanca et Rabat",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط"
-],
-"published": "2026-12-04",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/roche-recrute-2-profils-en-marketing-pharmaceutique-et-diagnostic-a-casablanca-et-rabat/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Villa Sahrai renforce ses équipes à Casablanca avec 10 profils en hôtellerie et spa",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-04",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/villa-sahrai-renforce-ses-equipes-a-casablanca-avec-10-profils-en-hotellerie-et-spa/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "L’Institut français du Maroc recrute 4 profils en CDI à Casablanca, Tanger et Meknès",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"مكناس",
-"طنجة"
-],
-"published": "2026-12-04",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/linstitut-francais-du-maroc-recrute-4-profils-en-cdi-a-casablanca-tanger-et-meknes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "2 offres d’emploi chez Vogue Retail Group en marketing et gestion de magasin",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"مكناس"
-],
-"published": "2026-12-04",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/2-offres-demploi-chez-vogue-retail-group-en-marketing-et-gestion-de-magasin/",
 "kind": ""
 },
 {
