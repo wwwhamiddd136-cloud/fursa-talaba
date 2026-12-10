@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T12:18:23Z",
+"updated": "2026-12-10T18:18:21Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 64
+"count": 68
 },
 "dreamjob.ma": {
 "ok": false,
@@ -21,6 +21,65 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "وزارة العدل: اللوائح الأولية لمرشحي مباراة لتوظيف 30 منتدبا قضائيا من الدرجة الثالثة في عدة تخصصات ليوم 17 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2027-01-17",
+"exam": null,
+"published": "2026-12-10",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23963",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "فتح باب الترشيحات لولوج إطار أستاذ التعليم العالي بمؤسسات تكوين الأطر العليا التابعة لوزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-10",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23962",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "لوائح المترشحات والمترشحين المدعوين لاجتياز الاختبارات الشفوية لمباريات ولوج سلك تأهيل أطر التدريس بالمراكز الجهوية لمهن التربية والتكوين – دورة نونبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-10",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23961",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "المديرية الجهوية بني ملال - خنيفرة: مباراة توظيف 08 أطباء عامون من الدرجة الأولى. آخر أجل للترشيح هو 24 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"بني ملال",
+"خنيفرة"
+],
+"posts": null,
+"deadline": "2026-12-24",
+"exam": null,
+"published": "2026-12-10",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23960",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "المجالس الإقليمية لجهة سوس ماسة: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 83 منصب",
@@ -228,7 +287,7 @@
 },
 {
 "type": "concours",
-"title": "جماعة مشور القصبة - عمالة مراكش: مباراة لتوظيف 23 في درجات وتخصصات مختلة في عدة تخصصات، آخر أجل هو 25 دجنبر 2026",
+"title": "جماعة مشور القصبة - عمالة مراكش: مباراة لتوظيف 23 منصبا في عدة درجات وتخصصات، آخر أجل هو 25 دجنبر 2026",
 "title_ar": "",
 "org": "",
 "cities": [
