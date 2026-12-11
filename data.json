@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T20:14:00Z",
+"updated": "2026-12-11T00:18:23Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 69
+"count": 61
 },
 "dreamjob.ma": {
 "ok": false,
@@ -21,6 +21,48 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "جماعات ترابية: مباريات توظيف 2 مهندسا دولة، 16 تقني الدرجة الثالثة و33 تقني الدرجة الرابعة. آخر أجل هو 25 و31 دجنبر 2026 و7 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2026-12-31",
+"exam": null,
+"published": "2026-12-10",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23967",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 33 منصبا في عدة تخصصات. آخر أجل للترشيح هو 17، 19، 21، 23 و26 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2026-12-26",
+"exam": null,
+"published": "2026-12-10",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23966",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "وزارة التشغيل والحوار الاجتماعي: النتائج النهائية لمباريات توظيف 40 منصبا في عدة درجات وتخصصات",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-10",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23965",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "المكتب الوطني للسكك الحديدية: مرشحي مباراة توظيف 100 منصب من مهندسي الدولة وحاملي الماستر في عدة تخصصات",
@@ -2478,143 +2520,6 @@
 },
 {
 "type": "concours",
-"title": "المركز الجهوي للاستثمار درعة تافيلات: مباريات توظيف 6 مناصب في عدة تخصصات. آخر أجل للترشيح هو 11 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-11",
-"exam": null,
-"published": "2026-11-29",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23912",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "غرفة الصناعة التقليدية لجهة الداخلة وادي الذهب: مباراة لتوظيف متصرف من الدرجة الثالثة تخصص القانون أو علم الاجتماع، آخر أجل هو 11 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"الداخلة"
-],
-"posts": null,
-"deadline": "2026-12-11",
-"exam": null,
-"published": "2026-11-29",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23911",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "غرفة الصناعة التقليدية لجهة الداخلة وادي الذهب: مباراة لتوظيف تقني من الدرجة الثالثة تخصص تدبير المقاولات، آخر أجل هو 11 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"الداخلة"
-],
-"posts": null,
-"deadline": "2026-12-11",
-"exam": null,
-"published": "2026-11-29",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23910",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "غرفة التجارة والصناعة والخدمات لجهة درعة تافيلالت: مباراة توظيف 2 متصرفين من الدرجة الثاانية. آخر أجل للترشيح هو 11 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-11",
-"exam": null,
-"published": "2026-11-28",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23908",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "غرفة التجارة والصناعة والخدمات لجهة درعة تافيلالت: مباراة توظيف 1 متصرف من الدرجة الثالثة. آخر أجل للترشيح هو 11 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-11",
-"exam": null,
-"published": "2026-11-28",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23906",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "جامعة الغرف المغربية للتجارة والصناعة والخدمات: مباراة توظيف 4 متصرفين من الدرجة الثانية في عدة تخصصات، آخر أجل هو 11 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-11",
-"exam": null,
-"published": "2026-11-28",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23905",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المجموعة الصحية الترابية فاس مكناس: مباريات توظيف ممرضين وتقنيي الصحة من الدرجة الأولى - 199 منصب. آخر أجل هو 11 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"فاس",
-"مكناس"
-],
-"posts": null,
-"deadline": "2026-12-11",
-"exam": null,
-"published": "2026-11-27",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23902",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "الوكالة الوطنية للسلامة الطرقية: مباراة توظيف 8 متصرفين من الدرجة الثانية في عدة تخصصات. آخر أجل هو 11 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"posts": null,
-"deadline": "2026-12-11",
-"exam": null,
-"published": "2026-11-27",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23901",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "الوكالة الوطنية للسلامة الطرقية: مباراة توظيف 87 تقنيا من الدرجة الثالثة في عدة تخصصات. آخر أجل هو 11 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"posts": null,
-"deadline": "2026-12-11",
-"exam": null,
-"published": "2026-11-27",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23900",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "المجلس الأعلى للسلطة القضائية: مباراة توظيف 300 ملحق قضائي. آخر أجل للترشيح هو 18 دجنبر 2026",
 "title_ar": "",
 "org": "",
@@ -2641,20 +2546,6 @@
 "published": "2026-11-27",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23898",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "شركة صورياد 2M: مباريات توظيف 55 منصب في عدة تخصصات ومجالات، آخر أجل هو 11 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-11",
-"exam": null,
-"published": "2026-11-27",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23897",
 "lang": "ar"
 },
 {
@@ -2700,20 +2591,6 @@
 "published": "2026-11-25",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23893",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المركز السينمائي المغربي: مباراة توظيف 2 متصرفين من الدرجة الثانية والثالثة و1 تقني من الدرجة الثالثة. الترشيح من 9 إلى 11 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-11",
-"exam": null,
-"published": "2026-11-25",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23892",
 "lang": "ar"
 },
 {
@@ -3352,18 +3229,6 @@
 "exam": "2027-01-31",
 "source": "emploi-public.ma",
 "url": "https://www.emploi-public.ma/fr/concours/details/a1c6e668-6fb2-470a-818c-6d6b8d5f574d"
-},
-{
-"type": "concours",
-"title": "Médecins premier grade - Echelle 11",
-"title_ar": "طبيب - السلم 11",
-"org": "Ministère de la Santé et de la Protection sociale",
-"cities": [],
-"posts": 10,
-"deadline": "2026-12-10",
-"exam": "2026-12-13",
-"source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/6e348f23-624f-4bc8-b7cd-049507d4c8f8"
 },
 {
 "type": "concours",
