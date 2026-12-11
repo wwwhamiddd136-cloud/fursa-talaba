@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T21:26:35Z",
+"updated": "2026-12-11T23:21:03Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,14 +12,31 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 64
+"count": 65
 },
 "dreamjob.ma": {
-"ok": true,
-"count": 118
+"ok": false,
+"count": 118,
+"error": "dreamjob feed error: <HTTPError 403: 'Forbidden'>"
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "وزارة الأسرة والتنمية الاجتماعية والمساواة: مباراة لتوظيف مساعد تقني من الدرجة الثانية \"سائق\"، آخر أجل هو 28 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"posts": null,
+"deadline": "2026-12-28",
+"exam": null,
+"published": "2026-12-11",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23972",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "وزارة التربية الوطنية: إعلان عن مواعد ومراكز إجراء الاختبارات الشفوية الخاصة بمباريات ولوج سلك تأهيل أطر التدريس - دورة نونبر 2026",
