@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T21:24:56Z",
+"updated": "2026-12-14T00:18:21Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 67
+"count": 63
 },
 "dreamjob.ma": {
 "ok": false,
@@ -644,20 +644,6 @@
 "published": "2026-12-10",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23964",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "وزارة العدل: اللوائح الأولية لمرشحي مباراة لتوظيف 30 منتدبا قضائيا من الدرجة الثالثة في عدة تخصصات ليوم 17 يناير 2027",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2027-01-17",
-"exam": null,
-"published": "2026-12-10",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23963",
 "lang": "ar"
 },
 {
@@ -2568,34 +2554,6 @@
 },
 {
 "type": "concours",
-"title": "مجموعة المعهد العالي للتجارة وإدارة المقاولات: مباريات توظيف 4 أساتذة محاضرين و2 متصرفين من الدرجة الثانية والثالثة، آخر أجل 14 دجنبر",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-11-30",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23917",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "الوكالة المغربية لمكافحة المنشطات: مباريات توظيف 6 مناصب في درجات وتخصصات مختلفة، آخر أجل للترشيح هو 14 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-14",
-"exam": null,
-"published": "2026-11-30",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23916",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "وزارة الصحة والحماية الاجتماعية: مباراة توظيف 74 طبيب عام من الدرجة الأولى. آخر أجل للترشيح هو 18 دجنبر 2026",
 "title_ar": "",
 "org": "",
@@ -2650,20 +2608,6 @@
 "published": "2026-11-27",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23898",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "عمالة إقليم تاونات: مباراة مشتركة بين الجماعات لتوظيف 138 منصبا من تقنيين من الدرجة الثالثة والرابعة في عدة تخصصات",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-11-26",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23896",
 "lang": "ar"
 },
 {
