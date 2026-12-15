@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T21:39:03Z",
+"updated": "2026-12-15T00:18:21Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -21,6 +21,73 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "وزارة إعداد التراب الوطني والتعمير والإسكان سياسة المدينة: مباريات لتوظيف 10 أساتذة محاضرين من الدرجة أ في عدة تخصصات",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط",
+"مراكش",
+"فاس",
+"أكادير",
+"وجدة",
+"تطوان"
+],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-15",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23989",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "بطاقة توصيف الاختبارات الشفوية لمباريات ولوج سلك تكوين الأطر المختصة بالمراكز الجهوية لمهن التربية والتكوين - دورة دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-15",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23988",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "جماعة سيدي الطيبي - عمالة القنيطرة: مباريات لتوظيف 17 منصبا من تقنيي الدرجين الثالثة والرابعة وطبيب وممرض من الدرجة الأولى",
+"title_ar": "",
+"org": "",
+"cities": [
+"القنيطرة"
+],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-14",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23987",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية: مباراة توظيف 03 تقني مسابح. آخر أجل للترشيح هو 25 دجنبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"مراكش"
+],
+"posts": null,
+"deadline": "2026-12-25",
+"exam": null,
+"published": "2026-12-14",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/23986",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "مجموعة التهيئة العمران: مباريات توظيف 01 مهندس طبوغرافي، 01 إطار قانوني و02 تقنيان متخصصان في الهندسة المدنية. آخر أجل للترشيح هو 26 و29 دجنبر 2026",
@@ -2578,24 +2645,6 @@
 },
 {
 "type": "concours",
-"title": "الشركة الجهوية متعددة الخدمات طنجة - تطوان - الحسيمة: النتائج النهائية لمباراة توظيف 131 منصب من أطر عليا وأطر وأعوان",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة",
-"تطوان",
-"الحسيمة"
-],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-12-01",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23919",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "المركز الاستشفائي الجامعي محمد السادس وجدة: مباراة لتوظيف 81 منصب من طبيب وصيادلة وممرضي وتقنيي الصحة، آخر أجل هو 17 دجنبر",
 "title_ar": "",
 "org": "",
@@ -2656,20 +2705,6 @@
 },
 {
 "type": "concours",
-"title": "وزارة الصحة والحماية الاجتماعية: النتائج النهائية لمباراة توظيف 2094 منصبا من أطر هيئة الممرضين وتقنيي الصحة بجهات المملكة",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-11-27",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23898",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "وزارة الصحة والحماية الإجتماعية: مباراة توظيف 120 تقنيا من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 19 فبراير 2027",
 "title_ar": "",
 "org": "",
@@ -2680,42 +2715,6 @@
 "published": "2026-11-26",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23895",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "الشركة الجهوية متعددة الخدمات مراكش - آسفي: مرشحي الاختبارات الشفوية لمباراة توظيف 168 عون إشراف من حاملي باك+3 وباك+2",
-"title_ar": "",
-"org": "",
-"cities": [
-"مراكش",
-"آسفي"
-],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-11-25",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23893",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "قطاع الفلاحة: مباراة توظيف 38 متصرفا من الدرجة الثانية في عدة تخصصات. الترشيح من 30 نونبر إلى 15 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط",
-"مراكش",
-"مكناس",
-"أكادير"
-],
-"posts": null,
-"deadline": "2026-12-15",
-"exam": null,
-"published": "2026-11-25",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23889",
 "lang": "ar"
 },
 {
