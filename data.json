@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T00:00:08Z",
+"updated": "2026-12-17T00:18:19Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -3332,30 +3332,6 @@
 "exam": "2027-01-29",
 "source": "emploi-public.ma",
 "url": "https://www.emploi-public.ma/fr/concours/details/7e420de1-8966-4368-90fb-d80f4e230cd0"
-},
-{
-"type": "concours",
-"title": "Pharmacien premier grade - Echelle 11",
-"title_ar": "صيدلي - السلم 11",
-"org": "Ministère de la Santé et de la Protection sociale",
-"cities": [],
-"posts": 1,
-"deadline": "2026-12-16",
-"exam": "2026-12-20",
-"source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/32478282-4603-43aa-954e-d392e3e2ff29"
-},
-{
-"type": "concours",
-"title": "Médecins premier grade - Echelle 11",
-"title_ar": "طبيب - السلم 11",
-"org": "Ministère de la Santé et de la Protection sociale",
-"cities": [],
-"posts": 4,
-"deadline": "2026-12-16",
-"exam": "2026-12-20",
-"source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/4a766760-a2c7-424b-be18-811cecb52459"
 },
 {
 "type": "concours",
