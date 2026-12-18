@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T00:31:03Z",
+"updated": "2026-12-18T06:18:26Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -7,8 +7,9 @@
 "error": "<urlopen error timed out>"
 },
 "stage.ma": {
-"ok": true,
-"count": 30
+"ok": false,
+"count": 30,
+"error": "source returned 0 items (blocked or empty)"
 },
 "alwadifa-maroc.com": {
 "ok": true,
