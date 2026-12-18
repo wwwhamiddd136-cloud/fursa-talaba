@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T18:18:25Z",
+"updated": "2026-12-18T21:54:58Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -13,7 +13,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 64
+"count": 65
 },
 "dreamjob.ma": {
 "ok": false,
@@ -22,6 +22,22 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "أطلس مولتي سيرفيس: الترشيح لتوظيف 115 تقني طيران. الترشيح قبل 1 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"posts": null,
+"deadline": "2027-01-01",
+"exam": null,
+"published": "2026-12-18",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24015",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "وزارة الاقتصاد والمالية: مرشحي اختبار الرياضة والاختبار الشفوي لمباراة توظيف 250 مفتشا للجمارك من الدرجة الثانية - للحاصلين على الإجازة",
