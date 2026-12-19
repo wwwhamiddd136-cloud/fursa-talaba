@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T21:54:58Z",
+"updated": "2026-12-19T00:18:24Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -13,7 +13,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 65
+"count": 67
 },
 "dreamjob.ma": {
 "ok": false,
@@ -22,6 +22,36 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "نتائج مباراة توظيف أساتذة مساعدين تخصصات: التواصل - الأمازيغية - الفيزياء والكيمياء - الخاص بموظفي قطاع التربية الوطنية والتعليم الأولي",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-19",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24017",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "المديرية العامة للوقاية المدنية: النتائج النهائية لمباراة توظيف 12 تقني من الدرجة الثالثة في عدة تخصصات",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-18",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24016",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "أطلس مولتي سيرفيس: الترشيح لتوظيف 115 تقني طيران. الترشيح قبل 1 يناير 2027",
@@ -2580,496 +2610,6 @@
 "lang": "ar"
 },
 {
-"type": "stage",
-"title": "Stage community manager en club de padel",
-"title_ar": "",
-"org": "Padel Plaza",
-"cities": [
-"الرباط"
-],
-"mode": "مختلط",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "من 3 إلى 6 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9370-stage-community-manager-en-club-de-padel"
-},
-{
-"type": "stage",
-"title": "Stage comptabilité en cabinet : IA et saisie comptable",
-"title_ar": "",
-"org": "Management Consulting and Account",
-"cities": [
-"سلا"
-],
-"mode": "حضوري",
-"kind": "تدريب عملي",
-"duration": "من 3 إلى 6 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9369-stage-comptabilite-en-cabinet-ia-et-saisie-comptable"
-},
-{
-"type": "stage",
-"title": "Stage pré-embauche architecture d'intérieur et design",
-"title_ar": "",
-"org": "Sarbo Design",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "أكثر من 6 أشهر",
-"pay": "2000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9368-stage-pre-embauche-architecture-dinterieur-et-design"
-},
-{
-"type": "stage",
-"title": "Stage assistant(e) de gestion et administration",
-"title_ar": "",
-"org": "SoonTech",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "من شهر إلى 3 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9367-stage-assistante-de-gestion-et-administration"
-},
-{
-"type": "stage",
-"title": "Stage pré-embauche en architecture et génie civil",
-"title_ar": "",
-"org": "FMT",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "من 3 إلى 6 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9366-stage-pre-embauche-en-architecture-et-genie-civil"
-},
-{
-"type": "stage",
-"title": "Stage PFE communication et médias digitaux",
-"title_ar": "",
-"org": "Fashion Trust MA",
-"cities": [
-"الرباط"
-],
-"mode": "حضوري",
-"kind": "تدريب نهاية الدراسة",
-"duration": "من 3 إلى 6 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9365-stage-pfe-communication-et-medias-digitaux"
-},
-{
-"type": "stage",
-"title": "Stage data analyst : consolidation et analyse de données",
-"title_ar": "",
-"org": "ONEE - Direction régionale",
-"cities": [
-"طنجة"
-],
-"mode": "حضوري",
-"kind": "تدريب عملي",
-"duration": "من شهر إلى 3 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9363-stage-data-analyst-consolidation-et-analyse-de-donnees"
-},
-{
-"type": "stage",
-"title": "Stage pré-embauche commercial(e) immobilier",
-"title_ar": "",
-"org": "Orbit",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "من شهر إلى 3 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9362-stage-pre-embauche-commerciale-immobilier"
-},
-{
-"type": "stage",
-"title": "Stage pré-embauche commercial(e) Omra et voyages",
-"title_ar": "",
-"org": "Jassar",
-"cities": [
-"الرباط"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "شهر واحد",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9361-stage-pre-embauche-commerciale-omra-et-voyages"
-},
-{
-"type": "stage",
-"title": "Stage réseaux et systèmes informatiques",
-"title_ar": "",
-"org": "Info6",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب عملي",
-"duration": "أكثر من 6 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9344-stage-reseaux-et-systemes-informatiques"
-},
-{
-"type": "stage",
-"title": "Stage marketing digital et réseaux sociaux en agence",
-"title_ar": "",
-"org": "MIVARA Agency",
-"cities": [
-"مراكش"
-],
-"mode": "حضوري",
-"kind": "تدريب عملي",
-"duration": "من شهر إلى 3 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9335-stage-marketing-digital-et-reseaux-sociaux-en-agence"
-},
-{
-"type": "stage",
-"title": "Stage PFE design graphique en agence de communication",
-"title_ar": "",
-"org": "DMC",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "أكثر من 6 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9334-stage-pfe-design-graphique-en-agence-de-communication"
-},
-{
-"type": "stage",
-"title": "Stage PFE audiovisuel et création de contenu vidéo",
-"title_ar": "",
-"org": "DMC",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "أكثر من 6 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9333-stage-pfe-audiovisuel-et-creation-de-contenu-video"
-},
-{
-"type": "stage",
-"title": "Stage PFE community manager et rédaction web mode",
-"title_ar": "",
-"org": "Fashion Trust MA",
-"cities": [
-"الرباط"
-],
-"mode": "حضوري",
-"kind": "تدريب نهاية الدراسة",
-"duration": "من 3 إلى 6 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9332-stage-pfe-community-manager-et-redaction-web-mode"
-},
-{
-"type": "stage",
-"title": "Stage PFE chargé(e) de partenariats et sponsoring (H/F)",
-"title_ar": "",
-"org": "Fashion Trust MA",
-"cities": [],
-"mode": "عن بعد",
-"kind": "تدريب نهاية الدراسة",
-"duration": "من 3 إلى 6 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9331-stage-pfe-chargee-de-partenariats-et-sponsoring-hf"
-},
-{
-"type": "stage",
-"title": "Stage marketing digital et SEO en immobilier de luxe",
-"title_ar": "",
-"org": "Orchid Island",
-"cities": [
-"مراكش"
-],
-"mode": "حضوري",
-"kind": "تدريب عملي",
-"duration": "من شهر إلى 3 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9330-stage-marketing-digital-et-seo-en-immobilier-de-luxe"
-},
-{
-"type": "stage",
-"title": "Stage pré-embauche technicien(ne) topographe",
-"title_ar": "",
-"org": "BET : WI Engineering",
-"cities": [
-"القنيطرة"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "من شهر إلى 3 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9328-stage-pre-embauche-technicienne-topographe"
-},
-{
-"type": "stage",
-"title": "Stage assistant(e) administratif(ve) et marketing immobilier",
-"title_ar": "",
-"org": "Atlas Croissance",
-"cities": [
-"أكادير"
-],
-"mode": "حضوري",
-"kind": "تدريب عملي",
-"duration": "من 3 إلى 6 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9327-stage-assistante-administratifve-et-marketing-immobilier"
-},
-{
-"type": "stage",
-"title": "Stage développement web : création de site WordPress",
-"title_ar": "",
-"org": "Kids Joy",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب عملي",
-"duration": "شهر واحد",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9325-stage-developpement-web-creation-de-site-wordpress"
-},
-{
-"type": "stage",
-"title": "Stage content creator et graphiste Photoshop (H/F)",
-"title_ar": "",
-"org": "MIVARA Agency",
-"cities": [
-"مراكش"
-],
-"mode": "حضوري",
-"kind": "تدريب عملي",
-"duration": "من شهر إلى 3 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9323-stage-content-creator-et-graphiste-photoshop-hf"
-},
-{
-"type": "stage",
-"title": "Stage pré-embauche assistant(e) administratif(ve) et comptable",
-"title_ar": "",
-"org": "Groupe CPSM",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "من 3 إلى 6 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9322-stage-pre-embauche-assistante-administratifve-et-comptable"
-},
-{
-"type": "stage",
-"title": "Stage en finance et assurance (H/F)",
-"title_ar": "",
-"org": "CGPS Assurances",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب عملي",
-"duration": "من 3 إلى 6 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9321-stage-en-finance-et-assurance-hf"
-},
-{
-"type": "stage",
-"title": "Stage marketing digital Meta Ads et TikTok Ads",
-"title_ar": "",
-"org": "Futian",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب عملي",
-"duration": "من شهر إلى 3 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9320-stage-marketing-digital-meta-ads-et-tiktok-ads"
-},
-{
-"type": "stage",
-"title": "Stage pré-embauche aide comptable en fiduciaire",
-"title_ar": "",
-"org": "Fiduciaire Benhamadi",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "من 3 إلى 6 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9319-stage-pre-embauche-aide-comptable-en-fiduciaire"
-},
-{
-"type": "stage",
-"title": "Stage pré-embauche créateur(trice) de contenu et Ads",
-"title_ar": "",
-"org": "Automize",
-"cities": [
-"سلا"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "أكثر من 6 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9318-stage-pre-embauche-createurtrice-de-contenu-et-ads"
-},
-{
-"type": "stage",
-"title": "Stage marketing digital et communication (H/F)",
-"title_ar": "",
-"org": "Media Leo Tech",
-"cities": [
-"أكادير"
-],
-"mode": "حضوري",
-"kind": "تدريب عملي",
-"duration": "من شهر إلى 3 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9317-stage-marketing-digital-et-communication-hf"
-},
-{
-"type": "stage",
-"title": "Stage aide comptable et assistant(e) administratif(ve)",
-"title_ar": "",
-"org": "Cabinet Bakadir",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "أكثر من 6 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9316-stage-aide-comptable-et-assistante-administratifve"
-},
-{
-"type": "stage",
-"title": "Stage pré-embauche assistant(e) commercial(e) e-commerce",
-"title_ar": "",
-"org": "Myanis",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "مختلط",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "من 3 إلى 6 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9315-stage-pre-embauche-assistante-commerciale-e-commerce"
-},
-{
-"type": "stage",
-"title": "Stage commercial en cabinet de conseil (H/F)",
-"title_ar": "",
-"org": "Madevco",
-"cities": [
-"الدار البيضاء"
-],
-"mode": "حضوري",
-"kind": "تدريب عملي",
-"duration": "من شهر إلى 3 أشهر",
-"pay": "",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9314-stage-commercial-en-cabinet-de-conseil-hf"
-},
-{
-"type": "stage",
-"title": "Stage pré-embauche en vente en ligne et e-commerce",
-"title_ar": "",
-"org": "Automize",
-"cities": [
-"سلا"
-],
-"mode": "حضوري",
-"kind": "تدريب ما قبل التوظيف",
-"duration": "من 3 إلى 6 أشهر",
-"pay": "1000 درهم / شهر",
-"published": "2026-11-18",
-"source": "stage.ma",
-"url": "https://stage.ma/offres-stage/9313-stage-pre-embauche-en-vente-en-ligne-et-e-commerce"
-},
-{
-"type": "concours",
-"title": "Attaché de justice - Echelle 10",
-"title_ar": "",
-"org": "Conseil Supérieur du Pouvoir Judiciaire",
-"cities": [],
-"posts": 300,
-"deadline": "2026-12-18",
-"exam": "2027-01-29",
-"source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/7e420de1-8966-4368-90fb-d80f4e230cd0"
-},
-{
 "type": "concours",
 "title": "Technicien de 3ème grade - Echelle 9",
 "title_ar": "تقني من الدرجة الثالثة - السلم 9",
@@ -3080,30 +2620,6 @@
 "exam": "2027-03-07",
 "source": "emploi-public.ma",
 "url": "https://www.emploi-public.ma/fr/concours/details/91221b77-0392-49e0-8e6c-b1ca9bb70b9e"
-},
-{
-"type": "concours",
-"title": "Pharmacien premier grade - Echelle 11",
-"title_ar": "صيدلي - السلم 11",
-"org": "Ministère de la Santé et de la Protection sociale",
-"cities": [],
-"posts": 4,
-"deadline": "2026-12-18",
-"exam": "2027-01-03",
-"source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/7d32403a-c665-4897-9772-13e69b32b643"
-},
-{
-"type": "concours",
-"title": "Médecins premier grade - Echelle 11",
-"title_ar": "طبيب - السلم 11",
-"org": "Ministère de la Santé et de la Protection sociale",
-"cities": [],
-"posts": 74,
-"deadline": "2026-12-18",
-"exam": "2027-01-03",
-"source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/9d21f49c-97f2-47af-83e0-33d28ee13922"
 },
 {
 "type": "concours",
