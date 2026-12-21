@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T15:01:00Z",
+"updated": "2026-12-21T18:18:27Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -13,15 +13,29 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 59
+"count": 61
 },
 "dreamjob.ma": {
 "ok": false,
 "count": 112,
-"error": "dreamjob feed error: ParseError('mismatched tag: line 93, column 2')"
+"error": "dreamjob feed error: <HTTPError 403: 'Forbidden'>"
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "وكالات حضرية: مباريات توظيف 1 مهندس طبوغرافي، 1 مهندس معماري، 1 إطار عالي 2 تقنيان متخصصان و1 سائق. آخر أجل هو 25 دجنبر 2026 و04 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2026-12-25",
+"exam": null,
+"published": "2026-12-21",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24023",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "جماعة تيزنيت: مباراة لتوظيف 11 منصب من تقنيي الدرجة الثالثة والرابعة وتقني الصحة وطبيب عام وبيطري ومهندس معماري، آخر أجل هو 8 يناير 2027",
