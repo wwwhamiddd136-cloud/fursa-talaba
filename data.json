@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T21:31:12Z",
+"updated": "2026-12-21T00:18:26Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -13,7 +13,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 68
+"count": 59
 },
 "dreamjob.ma": {
 "ok": false,
@@ -2125,22 +2125,6 @@
 },
 {
 "type": "concours",
-"title": "مكتب تنمية التعاون: شفوي مباراة توظيف 4 متصرفين من الدرجة الثانية و11 متصرفا من الدرجة الثالثة ليوم 21 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"posts": null,
-"deadline": "2026-12-21",
-"exam": null,
-"published": "2026-12-12",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23973",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "وزارة الأسرة والتنمية الاجتماعية والمساواة: مباراة لتوظيف مساعد تقني من الدرجة الثانية \"سائق\"، آخر أجل هو 28 دجنبر 2026",
 "title_ar": "",
 "org": "",
@@ -2241,20 +2225,6 @@
 },
 {
 "type": "concours",
-"title": "فتح باب الترشيحات لولوج إطار أستاذ التعليم العالي بمؤسسات تكوين الأطر العليا التابعة لوزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-12-10",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23962",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "لوائح المترشحات والمترشحين المدعوين لاجتياز الاختبارات الشفوية لمباريات ولوج سلك تأهيل أطر التدريس بالمراكز الجهوية لمهن التربية والتكوين – دورة نونبر 2026",
 "title_ar": "",
 "org": "",
@@ -2282,20 +2252,6 @@
 "published": "2026-12-10",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23960",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المجالس الإقليمية لجهة سوس ماسة: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 83 منصب",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-12-10",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23959",
 "lang": "ar"
 },
 {
@@ -2386,23 +2342,6 @@
 },
 {
 "type": "concours",
-"title": "المجالس الإقليمية لجهة مراكش - آسفي: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 105 منصب",
-"title_ar": "",
-"org": "",
-"cities": [
-"مراكش",
-"آسفي"
-],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-12-08",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23952",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "الوكالة الحضرية لتارودانت - تزنيت - طاطا: مباراة توظيف 02 تقنيان متخصصان. آخر أجل للترشيح هو 31 دجنبر 2026",
 "title_ar": "",
 "org": "",
@@ -2415,20 +2354,6 @@
 "published": "2026-12-08",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23951",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "أطلس أون لاين: مباراة توظيف 50 مستشارا للهاتف. أخر أجل للترشيح هو 21 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-21",
-"exam": null,
-"published": "2026-12-08",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23948",
 "lang": "ar"
 },
 {
@@ -2503,70 +2428,6 @@
 "published": "2026-12-07",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23942",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المجالس الإقليمية لجهة العيون الساقية الحمراء: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 20 منصب",
-"title_ar": "",
-"org": "",
-"cities": [
-"العيون"
-],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-12-07",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23941",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المجالس الإقليمية لجهة الدار البيضاء سطات: مباريات مشتركة لتوظيف أطباء عامين وبيطري وممرضي وتقنيي الصحة وتقني متخصص - 27 منصب",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"سطات"
-],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-12-06",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23937",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المجالس الإقليمية لجهة فاس مكناس: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقني متخصص - 67 منصب",
-"title_ar": "",
-"org": "",
-"cities": [
-"فاس",
-"مكناس"
-],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-12-06",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23936",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 14 منصبا في عدة تخصصات. آخر أجل للترشيح هو 17، 19 و21 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-21",
-"exam": null,
-"published": "2026-12-05",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23935",
 "lang": "ar"
 },
 {
