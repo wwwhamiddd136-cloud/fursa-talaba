@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T18:18:27Z",
+"updated": "2026-12-22T23:00:08Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 64
+"count": 66
 },
 "dreamjob.ma": {
 "ok": false,
@@ -21,6 +21,20 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "وزارة الصحة والحماية الإجتماعية: مباراة توظيف 70 تقنيا من الدرجة الرابعة في عدة تخصصات. آخر أجل للترشيح هو 12 مارس 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2027-03-12",
+"exam": null,
+"published": "2026-12-23",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24032",
+"lang": "ar"
+},
 {
 "type": "stage",
 "title": "Stage pré-embauche – Assistant·e comptabilité et RH",
@@ -52,6 +66,20 @@
 "published": "2026-12-22",
 "source": "stage.ma",
 "url": "https://stage.ma/offres-stage/9373-stage-operationnel-assistante-comptable"
+},
+{
+"type": "concours",
+"title": "الوكالة الوطنية لإنعاش التشغيل والكفاءات: النتائج النهائية لمباراة توظيف 86 منصب من مهندسين ومتصرفين وتقنيي الدرجة الثالثة",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-22",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24031",
+"lang": "ar"
 },
 {
 "type": "concours",
