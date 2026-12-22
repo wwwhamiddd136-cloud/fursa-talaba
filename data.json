@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T12:18:23Z",
+"updated": "2026-12-22T16:42:28Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -7,9 +7,8 @@
 "error": "<urlopen error timed out>"
 },
 "stage.ma": {
-"ok": false,
-"count": 0,
-"error": "source returned 0 items (blocked or empty)"
+"ok": true,
+"count": 2
 },
 "alwadifa-maroc.com": {
 "ok": true,
@@ -22,6 +21,38 @@
 }
 },
 "items": [
+{
+"type": "stage",
+"title": "Stage pré-embauche – Assistant·e comptabilité et RH",
+"title_ar": "",
+"org": "Societe SARL",
+"cities": [
+"برشيد"
+],
+"mode": "حضوري",
+"kind": "تدريب ما قبل التوظيف",
+"duration": "من شهر إلى 3 أشهر",
+"pay": "1000 درهم / شهر",
+"published": "2026-12-22",
+"source": "stage.ma",
+"url": "https://stage.ma/offres-stage/9372-stage-pre-embauche-assistante-comptabilite-et-rh"
+},
+{
+"type": "stage",
+"title": "Stage opérationnel – Assistante comptable",
+"title_ar": "",
+"org": "B.A.C",
+"cities": [
+"أكادير"
+],
+"mode": "مختلط",
+"kind": "تدريب عملي",
+"duration": "من شهر إلى 3 أشهر",
+"pay": "",
+"published": "2026-12-22",
+"source": "stage.ma",
+"url": "https://stage.ma/offres-stage/9373-stage-operationnel-assistante-comptable"
+},
 {
 "type": "concours",
 "title": "نتائج مباراة توظيف أستاذة مساعدين في عدة تخصصات - الخاص بموظفي قطاع التربية الوطنية والتعليم الأولي",
