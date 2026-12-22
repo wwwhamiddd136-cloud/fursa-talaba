@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T22:35:51Z",
+"updated": "2026-12-22T00:18:26Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -13,18 +13,32 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 63
+"count": 62
 },
 "dreamjob.ma": {
 "ok": false,
 "count": 112,
-"error": "dreamjob feed error: ParseError('mismatched tag: line 93, column 2')"
+"error": "dreamjob feed error: <HTTPError 403: 'Forbidden'>"
 }
 },
 "items": [
 {
 "type": "concours",
-"title": "جماعة ميكس - إقليم مولاي يعقوب: مباراة توظيف 03 تقنيين من الدرجة الثالثة و01 تقني من الدرجة الرابعة. آخر أجل للترشيح هو 13 يناير 2027",
+"title": "نتائج مباراة توظيف أستاذة مساعدين في عدة تخصصات - الخاص بموظفي قطاع التربية الوطنية والتعليم الأولي",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-22",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24027",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "جماعة ميكس - إقليم مولاي يعقوب: مباراة توظيف 3 تقنيين من الدرجة الثالثة و1 تقني من الدرجة الرابعة. آخر أجل للترشيح هو 13 يناير 2027",
 "title_ar": "",
 "org": "",
 "cities": [],
@@ -2396,38 +2410,6 @@
 "published": "2026-12-08",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23947",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المجالس الإقليمية لجهة الداخلة وادي الذهب: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة من الدرجة الأولى - 15 منصب",
-"title_ar": "",
-"org": "",
-"cities": [
-"الداخلة"
-],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-12-07",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23946",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المجالس الإقليمية لجهة طنجة: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة من الدرجة الأولى - 35 منصب. آخر أجل هو 22 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة"
-],
-"posts": null,
-"deadline": "2026-12-22",
-"exam": null,
-"published": "2026-12-07",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23945",
 "lang": "ar"
 },
 {
