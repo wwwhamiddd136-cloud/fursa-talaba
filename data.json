@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T20:39:18Z",
+"updated": "2026-12-24T00:18:35Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,15 +12,57 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 66
+"count": 65
 },
 "dreamjob.ma": {
 "ok": false,
 "count": 112,
-"error": "dreamjob feed error: <HTTPError 403: 'Forbidden'>"
+"error": "dreamjob feed error: ParseError('mismatched tag: line 93, column 2')"
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "لوائح المرشحين المدعوين لاجتياز المباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة بجهات المملكة",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": null,
+"exam": null,
+"published": "2026-12-24",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24038",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "المعهد الملكي للثقافة الأمازيغية: مباراة توظيف 1 مساعد تقني من الدرجة الثانية لمهمة سائق. آخر أجل للترشيح هو 18 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2027-01-18",
+"exam": null,
+"published": "2026-12-23",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24037",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "المعهد الملكي للثقافة الأمازيغية: مباراة توظيف 3 تقنيين من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 18 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2027-01-18",
+"exam": null,
+"published": "2026-12-23",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24036",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "تدقيق ترتيب مقرات التكوين الخاصة بمباريات ولوج سلك تأهيل أطر التدريس وسلك تكوين الأطر المختصة بالمراكز الجهوية لمهن التربية والتكوين",
@@ -243,22 +285,6 @@
 "published": "2026-12-19",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/24017",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المديرية العامة للوقاية المدنية: النتائج النهائية لمباراة توظيف 12 تقني من الدرجة الثالثة في عدة تخصصات",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-12-18",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/24016",
 "lang": "ar"
 },
 {
@@ -880,20 +906,6 @@
 "published": "2026-12-16",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/24002",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "المكتب الوطني للهيدروكاربورات والمعادن: مباراة توظيف تقنيين (2) في الجيولوجيا. آخر أجل للترشيح هو 24 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-24",
-"exam": null,
-"published": "2026-12-16",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/24001",
 "lang": "ar"
 },
 {
@@ -2418,23 +2430,6 @@
 },
 {
 "type": "concours",
-"title": "المديرية الجهوية بني ملال - خنيفرة: مباراة توظيف 08 أطباء عامون من الدرجة الأولى. آخر أجل للترشيح هو 24 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"بني ملال",
-"خنيفرة"
-],
-"posts": null,
-"deadline": "2026-12-24",
-"exam": null,
-"published": "2026-12-10",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23960",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "جماعات ترابية: مباريات توظيف 3 مهندسي الدولة من الدرجة الأولى، 1 ممرض من الدرجة الأولى، 25 تقنيا من الدرجة الثالثة و18 تقنيا من الدرجة الرابعة. آخر أج",
 "title_ar": "",
 "org": "",
@@ -2445,20 +2440,6 @@
 "published": "2026-12-09",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23958",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "مجموعة التهيئة العمران: مباريات توظيف 07 مناصب في عدة تخصصات. آخر أجل للترشيح هو 11، 12، 19 و24 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-24",
-"exam": null,
-"published": "2026-12-09",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23957",
 "lang": "ar"
 },
 {
