@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T00:18:29Z",
+"updated": "2026-12-27T05:36:18Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 61
+"count": 62
 },
 "dreamjob.ma": {
 "ok": false,
@@ -21,6 +21,23 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "المجموعة الصحية الترابية فاس مكناس: مباريات توظيف 69 منصبا من أطباء ومهندسين ومتصرفين وتقنيي الدرجة الثالثة، آخر أجل هو 11 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [
+"فاس",
+"مكناس"
+],
+"posts": null,
+"deadline": "2027-01-11",
+"exam": null,
+"published": "2026-12-27",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24053",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "وزارة الصناعة والتجارة والاستثمار والإدماج الاقتصادي: مباريات توظيف 35 منصب من مهندسين ومتصرفين وتقنيين ومساعدي تقنيين في عدة تخصصات",
