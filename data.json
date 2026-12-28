@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T19:41:48Z",
+"updated": "2026-12-28T00:18:25Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -21,6 +21,34 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "الحرس الملكي: مباراة الانخراط في درجة تقنيين متخصصين- وجنود موسقيين وجنود الصف - ذكور وإناث. الترشيح إلى غاية 7 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2027-01-07",
+"exam": null,
+"published": "2026-12-28",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24057",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "مؤسسة محمد السادس للنهوض بالأعمال الاجتماعية للتربية والتكوين: الترشيح لتوظيف 3 أطر رئيسية و1 إطار. آخر أجل للترشيح هو 22 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2027-01-22",
+"exam": null,
+"published": "2026-12-27",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24056",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "الشركة الجهوية متعددة الخدمات سوس ماسة: النتائج النهائية لمباريات توظيف 174 منصب من أطر ومهندسين وأعوان تنفيذ وأعوان إشراف",
@@ -492,20 +520,6 @@
 "published": "2026-12-18",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/24013",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "وزارة الاقتصاد والمالية والنجاعة العمومية: النتائج النهائية لمباراة توظيف 103 مهندسا للدولة للمالية، إيداع ملفات التوظيف يوم 28 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-28",
-"exam": null,
-"published": "2026-12-18",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/24012",
 "lang": "ar"
 },
 {
@@ -2427,22 +2441,6 @@
 "published": "2026-12-12",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23977",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "وزارة الأسرة والتنمية الاجتماعية والمساواة: مباراة لتوظيف مساعد تقني من الدرجة الثانية \"سائق\"، آخر أجل هو 28 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"posts": null,
-"deadline": "2026-12-28",
-"exam": null,
-"published": "2026-12-11",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23972",
 "lang": "ar"
 },
 {
