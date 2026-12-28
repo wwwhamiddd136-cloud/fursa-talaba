@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T11:16:30Z",
+"updated": "2026-12-28T12:18:42Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -17,7 +17,7 @@
 "dreamjob.ma": {
 "ok": false,
 "count": 112,
-"error": "dreamjob feed error: <HTTPError 403: 'Forbidden'>"
+"error": "dreamjob feed error: ParseError('mismatched tag: line 93, column 2')"
 }
 },
 "items": [
