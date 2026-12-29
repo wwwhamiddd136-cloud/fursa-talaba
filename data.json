@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T18:18:26Z",
+"updated": "2026-12-29T23:31:01Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 70
+"count": 73
 },
 "dreamjob.ma": {
 "ok": false,
@@ -21,6 +21,51 @@
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "الشركة الجهوية متعددة الخدمات فاس - مكناس: مرشحي مباريات توظيف 271 منصبا من أطر وأعوان إشراف وأعوان تنفيذ ليوم 3 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [
+"فاس",
+"مكناس"
+],
+"posts": null,
+"deadline": "2027-01-03",
+"exam": null,
+"published": "2026-12-30",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24069",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "وزارة الصحة والحماية الاجتماعية: لوائح الأولية لمرشحي مباراة توظيف 20 مهندس الدولة تخصصي البيوطبي والمعلوميات ليوم 10 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2027-01-10",
+"exam": null,
+"published": "2026-12-29",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24068",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "وزارة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة: مرشحي مباريات توظيف 65 منصب في عدة درجات وتخصصات ليوم 3 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2027-01-03",
+"exam": null,
+"published": "2026-12-29",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24067",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "وكالة الحوض المائي لأم الربيع: مباريات توظيف 08 في عدة درجات. آخر أجل للترشيح هو 14 يناير 2027",
@@ -37,12 +82,12 @@
 },
 {
 "type": "concours",
-"title": "وكالات حضرية: مباريات توظيف 05 مهندسين معماريين، 03 مهندسي الدولة و02 تقنيان متخصصان. آخر أجل للترشيح هو 08، 13 و15 يناير 2027",
+"title": "وكالات حضرية: مباريات توظيف 05 مهندسين معماريين، 03 مهندسي الدولة، 01 إطار و02 تقنيان متخصصان. آخر أجل للترشيح هو 08، 13، 15 و22 يناير 2027",
 "title_ar": "",
 "org": "",
 "cities": [],
 "posts": null,
-"deadline": "2027-01-15",
+"deadline": "2027-01-22",
 "exam": null,
 "published": "2026-12-29",
 "source": "alwadifa-maroc.com",
