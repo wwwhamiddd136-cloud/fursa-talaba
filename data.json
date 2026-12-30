@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T23:31:01Z",
+"updated": "2026-12-30T00:18:27Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,7 +12,7 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 73
+"count": 70
 },
 "dreamjob.ma": {
 "ok": false,
@@ -1323,22 +1323,6 @@
 "lang": "ar"
 },
 {
-"type": "concours",
-"title": "شركة التنمية وجدة للتهيئة: مباراة توظيف 2 تقنيين متخصصين في الهندسة المدنية. آخر أجل للترشيح هو 30 دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [
-"وجدة"
-],
-"posts": null,
-"deadline": "2026-12-30",
-"exam": null,
-"published": "2026-12-16",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23993",
-"lang": "ar"
-},
-{
 "type": "emploi",
 "title": "OCS Groupe recrute 7 profils à Casablanca, Tanger et Marrakech en CDI",
 "title_ar": "",
@@ -2620,20 +2604,6 @@
 "published": "2026-12-10",
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23967",
-"lang": "ar"
-},
-{
-"type": "concours",
-"title": "وزارة التشغيل والحوار الاجتماعي: النتائج النهائية لمباريات توظيف 40 منصبا في عدة درجات وتخصصات",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": null,
-"exam": null,
-"published": "2026-12-10",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23965",
 "lang": "ar"
 },
 {
