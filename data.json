@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T00:18:42Z",
+"updated": "2027-01-01T06:18:26Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
-"count": 5,
+"count": 4,
 "error": "<urlopen error timed out>"
 },
 "stage.ma": {
@@ -12,14 +12,46 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 72
+"count": 74
 },
 "dreamjob.ma": {
-"ok": true,
-"count": 118
+"ok": false,
+"count": 118,
+"error": "dreamjob feed error: <HTTPError 403: 'Forbidden'>"
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "الوكالة المغربية للأدوية والمنتجات الصحية: مباريات توظيف 9 مناصب من درجات وتخصصات مختلفة. آخر أجل هو 14 يناير و3 فبراير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2027-02-03",
+"exam": null,
+"published": "2027-01-01",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24083",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "الشركة الجهوية متعددة الخدمات الدار البيضاء-سطات: توظيف أكثر من 300 منصب من أطر وتقنيين ومؤهلين في عدة تخصصات، آخر أجل هو 13 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"سطات"
+],
+"posts": null,
+"deadline": "2027-01-13",
+"exam": null,
+"published": "2027-01-01",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24082",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "وزارة التربية الوطنية: مباراة مهنية للتعيين في الدرجة الأولى من إطار أستاذ التعليم الثانوي التأهيلي -6000 منصب. آخر أجل للترشيح هو 14 يناير 2027",
