@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T21:22:30Z",
+"updated": "2027-01-01T00:18:42Z",
 "sources": {
 "emploi-public.ma": {
 "ok": false,
@@ -12,15 +12,42 @@
 },
 "alwadifa-maroc.com": {
 "ok": true,
-"count": 71
+"count": 72
 },
 "dreamjob.ma": {
-"ok": false,
-"count": 112,
-"error": "dreamjob feed error: <HTTPError 403: 'Forbidden'>"
+"ok": true,
+"count": 118
 }
 },
 "items": [
+{
+"type": "concours",
+"title": "وزارة التربية الوطنية: مباراة مهنية للتعيين في الدرجة الأولى من إطار أستاذ التعليم الثانوي التأهيلي -6000 منصب. آخر أجل للترشيح هو 14 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2027-01-14",
+"exam": null,
+"published": "2027-01-01",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24081",
+"lang": "ar"
+},
+{
+"type": "concours",
+"title": "وزارة الداخلية: مباراة توظيف 40 مهندس دولة من الدرجة الأولى تخصص الهندسة المدنية. آخر أجل للترشيح هو 14 يناير 2027",
+"title_ar": "",
+"org": "",
+"cities": [],
+"posts": null,
+"deadline": "2027-01-14",
+"exam": null,
+"published": "2027-01-01",
+"source": "alwadifa-maroc.com",
+"url": "https://alwadifa-maroc.com/offre/show/id/24080",
+"lang": "ar"
+},
 {
 "type": "concours",
 "title": "وزارة الداخلية: مباراة توظيف 120 تقنيا من الدرجة الثالثة تخصص الهندسة المدنية. آخر أجل هو 14 يناير 2027",
@@ -82,6 +109,580 @@
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/24076",
 "lang": "ar"
+},
+{
+"type": "concours",
+"title": "Concours Professeurs de l’Enseignement Secondaire Qualifié Ministère de l’Éducation Nationale 2027 (6000 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-professeurs-de-lenseignement-secondaire-qualifie-ministere-de-leducation-nationale-2027-6000-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Agence du Bassin Hydraulique du Sebou 2027 (6 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"فاس"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-agence-du-bassin-hydraulique-du-sebou-2027-6-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement AMMPS 2027 (9 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-ammps-2027-9-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Agence du Bassin Hydraulique de la Moulouya 2027 (5 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"وجدة"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-agence-du-bassin-hydraulique-de-la-moulouya-2027-5-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Agence du Bassin Hydraulique de Sakia El Hamra et Oued Eddahab 2027 (5 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"العيون"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-agence-du-bassin-hydraulique-de-sakia-el-hamra-et-oued-eddahab-2027-5-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Ministère de l’Intérieur 2027 (160 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-ministere-de-linterieur-2027-160-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Postes de monteurs câbleurs en aéronautique à pourvoir chez RFM Collins Aerospace à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/postes-de-monteurs-cableurs-en-aeronautique-a-pourvoir-chez-rfm-collins-aerospace-a-casablanca/",
+"kind": ""
+},
+{
+"type": "stage",
+"title": "Projets de fin d’études: Orange Maroc recrute des stagiaires en IA, data et cybersécurité",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"أكادير"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/stage/projets-de-fin-detudes-orange-maroc-recrute-des-stagiaires-en-ia-data-et-cybersecurite/",
+"kind": "تدريب"
+},
+{
+"type": "emploi",
+"title": "Postes d’animateurs HSE à pourvoir chez EM Énergie sur un chantier à Rabat",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/postes-danimateurs-hse-a-pourvoir-chez-em-energie-sur-un-chantier-a-rabat/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Postes de développeurs des ventes à pourvoir chez SOMADIR dans plusieurs villes du Maroc",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/postes-de-developpeurs-des-ventes-a-pourvoir-chez-somadir-dans-plusieurs-villes-du-maroc/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement SRM Casablanca-Settat 2027 (+300 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"المحمدية",
+"الجديدة",
+"برشيد",
+"سطات"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-srm-casablanca-settat-2027-300-postes/",
+"kind": ""
+},
+{
+"type": "stage",
+"title": "AGC Automotive lance une campagne de recrutement de stagiaires PFE à Kénitra",
+"title_ar": "",
+"org": "",
+"cities": [
+"القنيطرة"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/stage/agc-automotive-lance-une-campagne-de-recrutement-de-stagiaires-pfe-a-kenitra/",
+"kind": "تدريب"
+},
+{
+"type": "stage",
+"title": "Aliantec lance une campagne de recrutement de stagiaires PFE en ingénierie à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/stage/aliantec-lance-une-campagne-de-recrutement-de-stagiaires-pfe-en-ingenierie-a-casablanca/",
+"kind": "تدريب"
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Université Ibn Zohr 2027 (10 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"العيون",
+"الداخلة"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-universite-ibn-zohr-2027-4-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Université Ibn Tofail 2026 (8 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"القنيطرة"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-universite-ibn-tofail-2026-5-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement ONHYM 2027 (4 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-onhym-2027-4-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "SIS Consultants embauche des développeurs .NET senior pour ses équipes à Rabat",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/sis-consultants-embauche-des-developpeurs-net-senior-pour-ses-equipes-a-rabat/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Commerciaux automobiles: Bamotors Maroc recrute 10 conseillers commerciaux KIA dans 5 villes",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"طنجة",
+"أكادير"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/commerciaux-automobiles-bamotors-maroc-recrute-10-conseillers-commerciaux-kia-dans-5-villes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Nuvio recrute 4 agents de terrain à Tanger, Casablanca et Agadir en CDI",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"طنجة",
+"أكادير"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/nuvio-recrute-4-agents-de-terrain-a-tanger-casablanca-et-agadir-en-cdi/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Université Abdelmalek Essaâdi 2027 (10 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"طنجة",
+"تطوان",
+"الحسيمة"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-universite-abdelmalek-essaadi-2027-10-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Université Mohammed V de Rabat 2027 (13 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-universite-mohammed-v-de-rabat-2027-3-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Agence du Bassin Hydraulique du Tensift 2027 (3 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"مراكش"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-agence-du-bassin-hydraulique-du-tensift-2027-3-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "L’agence de communication ALGORIMIX recrute des closers et commerciaux confirmés à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/lagence-de-communication-algorimix-recrute-des-closers-et-commerciaux-confirmes-a-casablanca/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement ACAPS 2027 (6 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-acaps-2027-6-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Agence du Bassin Hydraulique du Loukkos 2027 (3 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"تطوان"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-agence-du-bassin-hydraulique-du-loukkos-2027-3-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "2 offres d’emploi chez SFORHET pour des experts formateurs en hôtellerie de luxe à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/2-offres-demploi-chez-sforhet-pour-des-experts-formateurs-en-hotellerie-de-luxe-a-casablanca/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Résultats Définitifs Concours Ministère de la Justice 2026 (111 Commissaires de Justice)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/resultats-definitifs-concours-ministere-de-la-justice-2026-111-commissaires-de-justice/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Ministère de l’Economie et des Finances 2027 (125 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-ministere-de-leconomie-et-des-finances-2027-25-inspecteurs-des-finances/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Capgemini lance une campagne de recrutement de 9 développeurs et ingénieurs à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/capgemini-lance-une-campagne-de-recrutement-de-9-developpeurs-et-ingenieurs-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "L’EMSI embauche des docteurs en informatique en CDI pour Casablanca, Rabat, Tanger et Marrakech",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"طنجة"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/lemsi-embauche-des-docteurs-en-informatique-en-cdi-pour-casablanca-rabat-tanger-et-marrakech/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "DEKRA Expertise lance une campagne de recrutement à Tanger, Marrakech, Casablanca, Agadir et Kénitra",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"مراكش",
+"طنجة",
+"أكادير",
+"القنيطرة"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/dekra-expertise-lance-une-campagne-de-recrutement-a-tanger-marrakech-casablanca-agadir-et-kenitra/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Fez Smart Factory (FSF) recrute Plusieurs Profils à Fès",
+"title_ar": "",
+"org": "",
+"cities": [
+"فاس"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/fez-smart-factory-fsf-recrute-plusieurs-profils-a-fes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "ADM Value recrute à Rabat: découvrez nos nouvelles opportunités !",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/adm-value-recrute-plusieurs-profils/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Résultats Définitifs Concours Taalim 2026 (17.953 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"أكادير",
+"وجدة"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/resultats-definitifs-concours-taalim-novembre-2026/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "نتائج شفوي مباراة التعليم دورة نونبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/resultats-oral-concours-taalim-novembre-2026/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "النتائج النهائية لمباراة التعليم دورة نونبر 2026",
+"title_ar": "",
+"org": "",
+"cities": [],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/resultats-definitifs-mobarat-taalim-novembre-2026/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "wolouj.men.gov.ma التسجيل في مباراة التعليم 2027/2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"فاس",
+"مكناس",
+"طنجة",
+"أكادير",
+"وجدة",
+"تطوان",
+"القنيطرة",
+"المحمدية"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/alwadifa/woulouj-men-gov-ma/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Tawdif.men.gov.ma التسجيل في مباراة التعليم 2027/2026",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"فاس",
+"مكناس",
+"طنجة",
+"أكادير",
+"وجدة",
+"تطوان",
+"القنيطرة",
+"المحمدية"
+],
+"published": "2026-12-31",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/alwadifa/tawdif-men-gov-ma/",
+"kind": ""
 },
 {
 "type": "concours",
@@ -180,6 +781,386 @@
 "lang": "ar"
 },
 {
+"type": "emploi",
+"title": "Fondation Arrawaj recrute des Chefs d’Agence Bac+3 à Tiflet",
+"title_ar": "",
+"org": "",
+"cities": [],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-chefs-agence-tiflet/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Fondation Arrawaj recrute des Chefs d’Agence Bac+3 à Marrakech et Chichaoua",
+"title_ar": "",
+"org": "",
+"cities": [
+"مراكش"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-chefs-agence-marrakech-chichaoua/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Fondation Arrawaj recrute des Chefs d’Agence Bac+3 à Sidi Bennour, Had Ouled Frej et Sidi Smaïl",
+"title_ar": "",
+"org": "",
+"cities": [
+"الجديدة"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-chefs-agence-sidi-bennour-had-ouled-frej-sidi-smail/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "G4MST lance une campagne de recrutement de commerciaux terrain pour les stations-service au Maroc",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/g4mst-lance-une-campagne-de-recrutement-de-commerciaux-terrain-pour-les-stations-service-au-maroc/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "CID lance une grande campagne de recrutement de 30 profils en ingénierie et BTP",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط",
+"سلا",
+"أكادير"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/cid-lance-une-grande-campagne-de-recrutement-de-30-profils-en-ingenierie-et-btp/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement SNTL 2027 (3 Cadres Supérieurs en Informatique)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-sntl-2027-3-cadres-superieurs-en-informatique/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Akkodis Maroc embauche des assistants administratifs de niveau Bac+2 pour son site de Tanger",
+"title_ar": "",
+"org": "",
+"cities": [
+"طنجة"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/akkodis-maroc-embauche-des-assistants-administratifs-de-niveau-bac2-pour-son-site-de-tanger/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Ministère de la Santé 2027 (683 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"فاس",
+"أكادير",
+"وجدة",
+"تطوان",
+"بني ملال",
+"العيون",
+"الداخلة"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-ministere-de-la-sante-2027-686-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "RATP Dev Casablanca recrute 3 cadres en gestion, projets et contrats en CDI",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/ratp-dev-casablanca-recrute-3-cadres-en-gestion-projets-et-contrats-en-cdi/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Postes de techniciens à pourvoir chez Waterleau: 3 profils à Kénitra, Fès et Marrakech",
+"title_ar": "",
+"org": "",
+"cities": [
+"مراكش",
+"فاس",
+"القنيطرة"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/postes-de-techniciens-a-pourvoir-chez-waterleau-3-profils-a-kenitra-fes-et-marrakech/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Postes de production et maintenance à pourvoir chez Deli’s: 6 profils à Mansouria",
+"title_ar": "",
+"org": "",
+"cities": [],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/postes-de-production-et-maintenance-a-pourvoir-chez-delis-6-profils-a-mansouria/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Agence Urbaine de Ouarzazate-Zagora-Tinghir 2027 (3 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"ورزازات"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-agence-urbaine-de-ouarzazate-zagora-tinghir-2027-3-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Postes de maintenance, vente et contrôle à pourvoir chez PAUL: 4 profils à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/postes-de-maintenance-vente-et-controle-a-pourvoir-chez-paul-4-profils-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Evernex lance une campagne de recrutement de 3 profils confirmés à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/evernex-lance-une-campagne-de-recrutement-de-3-profils-confirmes-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "2 offres d’emploi chez Synophar Laboratoires pour des délégués médicaux à Fès et Marrakech",
+"title_ar": "",
+"org": "",
+"cities": [
+"مراكش",
+"فاس"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/2-offres-demploi-chez-synophar-laboratoires-pour-des-delegues-medicaux-a-fes-et-marrakech/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "L’UM6P lance une campagne de recrutement de 25 profils à Benguerir et Rabat",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط",
+"العيون"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/lum6p-lance-une-campagne-de-recrutement-de-25-profils-a-benguerir-et-rabat/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Atlas Multiservices 2026 (163 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-atlas-multiservices-2026-115-techniciens-aeronautiques/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "TECTRA embauche 10 opérateurs pontiers en intérim pour une usine de batteries à Tanger",
+"title_ar": "",
+"org": "",
+"cities": [
+"طنجة"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/tectra-embauche-10-operateurs-pontiers-en-interim-pour-une-usine-de-batteries-a-tanger/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Gardiennage et paie: Ainsi Maroc Group recrute des agents de surveillance à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/ainsi-maroc-group-emploi-recrutement/gardiennage-et-paie-ainsi-maroc-group-recrute-des-agents-de-surveillance-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Ozon Express embauche 2 agents de vidéosurveillance pour le service de nuit à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/ozon-express-embauche-2-agents-de-videosurveillance-pour-le-service-de-nuit-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "A&T Energy embauche 4 chaudronniers expérimentés pour ses projets industriels à El Jadida",
+"title_ar": "",
+"org": "",
+"cities": [
+"الجديدة"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/at-energy-embauche-4-chaudronniers-experimentes-pour-ses-projets-industriels-a-el-jadida/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Liste des Convoqués Concours SRM Fès-Meknès 2026 (271 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"فاس",
+"مكناس",
+"تازة"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/liste-des-convoques-concours-srm-fes-meknes-2026-271-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Procangr embauche des ingénieurs d’État en génie minéral pour son site de Khouribga",
+"title_ar": "",
+"org": "",
+"cities": [
+"خريبكة"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/procangr-embauche-des-ingenieurs-detat-en-genie-mineral-pour-son-site-de-khouribga/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Akdital lance une campagne de recrutement de 3 profils à Casablanca, Marrakech et Essaouira",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"مراكش",
+"الصويرة"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/akdital-lance-une-campagne-de-recrutement-de-3-profils-a-casablanca-marrakech-et-essaouira/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "4 offres d’emploi chez Xpertize Africa en finance, droit, supply chain et production",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"القنيطرة"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/4-offres-demploi-chez-xpertize-africa-en-finance-droit-supply-chain-et-production/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Bank Of Africa lance une campagne de recrutement de 5 profils bancaires à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-30",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/bank-of-africa-lance-une-campagne-de-recrutement-de-5-profils-bancaires-a-casablanca/",
+"kind": ""
+},
+{
 "type": "concours",
 "title": "وزارة الصحة والحماية الاجتماعية: لوائح الأولية لمرشحي مباراة توظيف 20 مهندس الدولة تخصصي البيوطبي والمعلوميات ليوم 10 يناير 2027",
 "title_ar": "",
@@ -268,6 +1249,402 @@
 "lang": "ar"
 },
 {
+"type": "emploi",
+"title": "Aéroport Mohammed V: l’ANAPEC recrute 50 agents d’escale et contrôleurs de trafic à Nouaceur",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/aeroport-mohammed-v-lanapec-recrute-50-agents-descale-et-controleurs-de-trafic-a-nouaceur/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Agence du Bassin Hydraulique de l’Oum Er-Rbia 2027 (8 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"بني ملال"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-agence-du-bassin-hydraulique-de-loum-er-rbia-2027-8-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Postes de techniciens pneumatiques à pourvoir chez Michelin à Casablanca, ouverts aux débutants",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/postes-de-techniciens-pneumatiques-a-pourvoir-chez-michelin-a-casablanca-ouverts-aux-debutants/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "COFICAB recrute 5 profils en maintenance, performance industrielle, HSE et commerce à Tanger",
+"title_ar": "",
+"org": "",
+"cities": [
+"طنجة"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/coficab-recrute-5-profils-en-maintenance-performance-industrielle-hse-et-commerce-a-tanger/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Inovadex Consulting recrute 4 consultants et chefs de projet SAP en CDI à Rabat",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/inovadex-consulting-recrute-4-consultants-et-chefs-de-projet-sap-en-cdi-a-rabat/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Liste des Convoqués Concours Ministère de l’Aménagement du Territoire 2027 (65 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/liste-des-convoques-concours-ministere-de-lamenagement-du-territoire-2027-65-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Marwa embauche des conseillères commerciales et des assistants de magasin à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/marwa-embauche-des-conseilleres-commerciales-et-des-assistants-de-magasin-a-casablanca/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Agence Urbaine d’Al Hoceima 2027 (4 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الحسيمة"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-agence-urbaine-dal-hoceima-2027-4-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Maintenance industrielle: Aya Gold & Silver recrute des agents bureau des méthodes Bac+2",
+"title_ar": "",
+"org": "",
+"cities": [
+"تارودانت"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/maintenance-industrielle-aya-gold-silver-recrute-des-agents-bureau-des-methodes-bac2/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Postes de délégués médicaux à pourvoir chez InQure Health dans 9 villes du Maroc",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"فاس",
+"مكناس",
+"طنجة",
+"أكادير",
+"وجدة",
+"القنيطرة"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/postes-de-delegues-medicaux-a-pourvoir-chez-inqure-health-dans-9-villes-du-maroc/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Royal Air Maroc embauche 2 managers Bac+5 en planification et opérations sol à Nouaceur",
+"title_ar": "",
+"org": "",
+"cities": [],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/royal-air-maroc-embauche-2-managers-bac5-en-planification-et-operations-sol-a-nouaceur/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Intelcia recrute à Casablanca, Rabat, Meknès et El Jadida: 9 offres en CDI, du service client au support technique",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مكناس",
+"الجديدة"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/intelcia-recrute-a-casablanca-rabat-meknes-et-el-jadida-9-offres-en-cdi-du-service-client-au-support-technique/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Saham Bank lance une campagne de recrutement de 7 profils confirmés à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/saham-bank-lance-une-campagne-de-recrutement-de-7-profils-confirmes-a-casablanca/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Agence Urbaine de Berrechid-Benslimane 2026 (3 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"برشيد"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-agence-urbaine-de-berrechid-benslimane-2026-3-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "3 postes d’agents commerciaux à pourvoir chez GAEM, distributeur BYD à Mohammedia",
+"title_ar": "",
+"org": "",
+"cities": [
+"المحمدية"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/3-postes-dagents-commerciaux-a-pourvoir-chez-gaem-distributeur-byd-a-mohammedia/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Concentrix recrute dans 8 villes au Maroc: 17 offres de conseillers clients, en service client et télévente",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"سلا",
+"مراكش",
+"فاس",
+"مكناس",
+"أكادير",
+"القنيطرة"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/concentrix-recrute-dans-8-villes-au-maroc-17-offres-de-conseillers-clients-en-service-client-et-televente/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "2 offres d’emploi en Core Banking chez Dautom à Casablanca pour des profils francophones",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/2-offres-demploi-en-core-banking-chez-dautom-a-casablanca-pour-des-profils-francophones/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Génie civil et topographie: BTP Consulting recrute 6 ingénieurs et techniciens à Larache",
+"title_ar": "",
+"org": "",
+"cities": [],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/genie-civil-et-topographie-btp-consulting-recrute-6-ingenieurs-et-techniciens-a-larache/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Sunset Hospitality Company recrute 10 profils en CDI à Casablanca, Marrakech et Midelt",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"مراكش"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/sunset-hospitality-company-recrute-10-profils-en-cdi-a-casablanca-marrakech-et-midelt/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Université Sidi Mohamed Ben Abdellah 2027 (4 Techniciens)",
+"title_ar": "",
+"org": "",
+"cities": [
+"فاس"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-universite-sidi-mohamed-ben-abdellah-2027-4-techniciens/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Université Mohammed Premier Oujda 2027 (4 Administrateurs)",
+"title_ar": "",
+"org": "",
+"cities": [
+"وجدة",
+"بركان"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-universite-mohammed-premier-oujda-2027-4-administrateurs/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Tersea recrute des gestionnaires de sinistres automobiles expérimentés en CDI à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/tersea-recrute-des-gestionnaires-de-sinistres-automobiles-experimentes-en-cdi-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "6 offres d’emploi chez COPAG à Taroudant et Tiznit en élevage, logistique et qualité",
+"title_ar": "",
+"org": "",
+"cities": [
+"تارودانت",
+"تيزنيت"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/6-offres-demploi-chez-copag-a-taroudant-et-tiznit-en-elevage-logistique-et-qualite/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Solutions IT: Midis Group recrute 2 profils commerciaux et avant-vente à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/solutions-it-midis-group-recrute-2-profils-commerciaux-et-avant-vente-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Fondation Arrawaj recrute des Chefs d’Agence Bac+3 à Essaouira",
+"title_ar": "",
+"org": "",
+"cities": [
+"الصويرة"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-chefs-agence-essaouira/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Fondation Arrawaj recrute des Chefs d’Agence Bac+3 à Laâyoune",
+"title_ar": "",
+"org": "",
+"cities": [
+"العيون"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-chefs-agence-laayoune/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Fondation Arrawaj recrute des Chefs d’Agence Bac+3 à Rabat et région",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط",
+"تمارة"
+],
+"published": "2026-12-29",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-chefs-agence-rabat-et-region/",
+"kind": ""
+},
+{
 "type": "concours",
 "title": "اللوائح الأولية للمترشحين المقبولين لاجتياز الاختبارات الكتابية لمباريات توظيف منتدبين قضائيين ومحررين قضائيين من الدرجة الثالثة والرابعة",
 "title_ar": "",
@@ -354,6 +1731,396 @@
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/24057",
 "lang": "ar"
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Commune Fnideq 2027 (15 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-commune-fnideq-2027-15-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Agence du Bassin Hydraulique de Souss Massa 2027 (4 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"أكادير"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-agence-du-bassin-hydraulique-de-souss-massa-2027-4-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Liste des Convoqués Concours Ministère de la Justice 2027 (220 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/liste-des-convoques-concours-ministere-de-la-justice-2027-220-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Parthenon Holding lance une campagne de recrutement de 8 profils en CDI à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/parthenon-holding-lance-une-campagne-de-recrutement-de-8-profils-en-cdi-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "GSM Al Maghrib embauche 30 techniciens maintenance et réseau informatique dans tout le Maroc",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/gsm-al-maghrib-embauche-30-techniciens-maintenance-et-reseau-informatique-dans-tout-le-maroc/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Fidelfi recrute des ingénieurs réseaux et sécurité Bac+5 à Agadir pour son équipe IT",
+"title_ar": "",
+"org": "",
+"cities": [
+"أكادير"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/fidelfi-recrute-des-ingenieurs-reseaux-et-securite-bac5-a-agadir-pour-son-equipe-it/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Le CMI embauche 10 profils en monétique, systèmes d’information et finance à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/le-cmi-embauche-10-profils-en-monetique-systemes-dinformation-et-finance-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Digital Virgo embauche 2 profils en acquisition digitale et gaming mobile à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/digital-virgo-embauche-2-profils-en-acquisition-digitale-et-gaming-mobile-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "TotalEnergies recrute 2 cadres en CDI pour sa filiale aéronautique Composite Industrie Maroc",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/totalenergies-recrute-2-cadres-en-cdi-pour-sa-filiale-aeronautique-composite-industrie-maroc/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Hôtellerie de luxe: Pickalbatros recrute 6 cadres de direction et managers à Marrakech",
+"title_ar": "",
+"org": "",
+"cities": [
+"مراكش"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/hotellerie-de-luxe-pickalbatros-recrute-6-cadres-de-direction-et-managers-a-marrakech/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement OFPPT 2026 (49 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-ofppt-2026-37-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Sofrecom Maroc embauche 4 profils en développement web, achats et data à Rabat et Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/sofrecom-maroc-embauche-4-profils-en-developpement-web-achats-et-data-a-rabat-et-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Après-vente Toyota: Jameel Motors recrute 2 profils de conseillers de service à Casablanca",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"طنجة"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/apres-vente-toyota-jameel-motors-recrute-2-profils-de-conseillers-de-service-a-casablanca/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Le distributeur Transmed recrute 8 profils en vente et supply chain à Casablanca et Rabat",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/le-distributeur-transmed-recrute-8-profils-en-vente-et-supply-chain-a-casablanca-et-rabat/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Audit, marketing et commerce: PETROM recrute 9 profils dont 2 auditeurs internes",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/audit-marketing-et-commerce-petrom-recrute-9-profils-dont-2-auditeurs-internes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "L’ANAPEC lance une campagne de recrutement de 25 releveurs de compteurs à Sidi Slimane",
+"title_ar": "",
+"org": "",
+"cities": [],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/lanapec-lance-une-campagne-de-recrutement-de-25-releveurs-de-compteurs-a-sidi-slimane/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "10 offres d’emploi chez Adient à Kénitra et Tiflet en qualité, production et logistique",
+"title_ar": "",
+"org": "",
+"cities": [
+"القنيطرة"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/10-offres-demploi-chez-adient-a-kenitra-et-tiflet-en-qualite-production-et-logistique/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "9 offres d’emploi chez Azura à Agadir en finance, RH, maintenance et informatique",
+"title_ar": "",
+"org": "",
+"cities": [
+"أكادير"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/9-offres-demploi-chez-azura-a-agadir-en-finance-rh-maintenance-et-informatique/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "6 offres d’emploi chez Glovo à Casablanca en juridique, ventes, opérations et marketing",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/6-offres-demploi-chez-glovo-a-casablanca-en-juridique-ventes-operations-et-marketing/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Colorado recrute 8 collaborateurs en CDI pour ses sites de Casablanca et Dar Bouazza",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/colorado-recrute-8-collaborateurs-en-cdi-pour-ses-sites-de-casablanca-et-dar-bouazza/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Postes de métreurs-projeteurs CFO/CFA en génie électrique à pourvoir chez Lamalif Group à Marrakech",
+"title_ar": "",
+"org": "",
+"cities": [
+"مراكش"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/postes-de-metreurs-projeteurs-cfo-cfa-en-genie-electrique-a-pourvoir-chez-lamalif-group-a-marrakech/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Fondation Mohammed VI 2026 (4 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-fondation-mohammed-vi-2026-4-postes/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Banque et sécurité réseau: Al Akhdar Bank recrute 4 profils dans quatre villes",
+"title_ar": "",
+"org": "",
+"cities": [
+"الرباط",
+"مراكش",
+"القنيطرة",
+"الجديدة"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/banque-et-securite-reseau-al-akhdar-bank-recrute-4-profils-dans-quatre-villes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Résultats Définitifs Concours SRM Souss Massa 2026 (174 Postes)",
+"title_ar": "",
+"org": "",
+"cities": [
+"أكادير",
+"تارودانت",
+"تيزنيت"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/resultats-definitifs-concours-srm-souss-massa-2026-174-postes/",
+"kind": ""
+},
+{
+"type": "concours",
+"title": "Concours de Recrutement Garde Royale 2027",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-garde-royale-2027/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Fondation Arrawaj recrute des Chargés de Portefeuille et Chefs d’Agence (Tout le Maroc)",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-plusieurs-profils-tout-le-maroc/",
+"kind": ""
+},
+{
+"type": "emploi",
+"title": "Concentrix recrute 33 profils en relation client à Rabat, Casablanca, Marrakech, Agadir et Fès",
+"title_ar": "",
+"org": "",
+"cities": [
+"الدار البيضاء",
+"الرباط",
+"مراكش",
+"فاس",
+"أكادير"
+],
+"published": "2026-12-28",
+"deadline": null,
+"source": "dreamjob.ma",
+"url": "https://www.dreamjob.ma/emploi/concentrix-recrute-plusieurs-profils/",
+"kind": ""
 },
 {
 "type": "concours",
@@ -800,22 +2567,6 @@
 },
 {
 "type": "concours",
-"title": "أطلس مولتي سيرفيس: الترشيح لتوظيف 115 تقني طيران. الترشيح قبل 1 يناير 2027",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"posts": null,
-"deadline": "2027-01-01",
-"exam": null,
-"published": "2026-12-18",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/24015",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "وزارة الاقتصاد والمالية: مرشحي اختبار الرياضة والاختبار الشفوي لمباراة توظيف 250 مفتشا للجمارك من الدرجة الثانية - للحاصلين على الإجازة",
 "title_ar": "",
 "org": "",
@@ -915,467 +2666,6 @@
 "lang": "ar"
 },
 {
-"type": "emploi",
-"title": "L’ANAPEC embauche 1615 opérateurs de production pour l’automobile et l’industrie dans 7 villes",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"طنجة",
-"القنيطرة",
-"الجديدة",
-"برشيد"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/lanapec-embauche-1615-operateurs-de-production-pour-lautomobile-et-lindustrie-dans-7-villes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Sofitel Rabat Jardin des Roses embauche 16 profils en hôtellerie, cuisine et spa",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/sofitel-rabat-jardin-des-roses-embauche-16-profils-en-hotellerie-cuisine-et-spa/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Câblage automobile: TRIGO Maroc recrute des contrôleurs qualité expérimentés dans la région de Kénitra",
-"title_ar": "",
-"org": "",
-"cities": [
-"القنيطرة"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/cablage-automobile-trigo-maroc-recrute-des-controleurs-qualite-experimentes-dans-la-region-de-kenitra/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Génie civil: Ask Advisory recrute des ingénieurs d’État avec 5 ans d’expérience",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/genie-civil-ask-advisory-recrute-des-ingenieurs-detat-avec-5-ans-dexperience/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement Ministère de l’Equipement, de l’Eau et des Forêts 2027 (10 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-ministere-de-lequipement-de-leau-et-des-forets-2027-10-postes/",
-"kind": ""
-},
-{
-"type": "stage",
-"title": "Projets de fin d’études: Tronico Atlas recrute des stagiaires en génie industriel et data",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/stage/projets-de-fin-detudes-tronico-atlas-recrute-des-stagiaires-en-genie-industriel-et-data/",
-"kind": "تدريب"
-},
-{
-"type": "emploi",
-"title": "L3M Holding lance une campagne de recrutement de 3 profils commerciaux à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/l3m-holding-lance-une-campagne-de-recrutement-de-3-profils-commerciaux-a-casablanca/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "DEKRA Expertise recrute des convoyeurs de véhicules expérimentés titulaires du permis B au Maroc",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/dekra-expertise-recrute-des-convoyeurs-de-vehicules-experimentes-titulaires-du-permis-b-au-maroc/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Auto Hall recrute des conseillers commerciaux pour lancer la marque premium iCAUR à Marrakech",
-"title_ar": "",
-"org": "",
-"cities": [
-"مراكش"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/auto-hall-recrute-des-conseillers-commerciaux-pour-lancer-la-marque-premium-icaur-a-marrakech/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Colorado lance une campagne de recrutement de 9 profils à Dar Bouazza et Rabat",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/colorado-lance-une-campagne-de-recrutement-de-9-profils-a-dar-bouazza-et-rabat/",
-"kind": ""
-},
-{
-"type": "stage",
-"title": "VINCI Energies lance une campagne de recrutement de stagiaires RH et marketing à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/stage/vinci-energies-lance-une-campagne-de-recrutement-de-stagiaires-rh-et-marketing-a-casablanca/",
-"kind": "تدريب"
-},
-{
-"type": "emploi",
-"title": "10 postes d’animateurs en alphabétisation à pourvoir chez l’ANAPEC à Youssoufia",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/10-postes-danimateurs-en-alphabetisation-a-pourvoir-chez-lanapec-a-youssoufia/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "MyOpla recrute des télévendeurs et commerciaux B2B à Tétouan pour le marché français",
-"title_ar": "",
-"org": "",
-"cities": [
-"تطوان"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/myopla-recrute-des-televendeurs-et-commerciaux-b2b-a-tetouan-pour-le-marche-francais/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "2 offres d’emploi chez Safe Pack Company à Fès en commerce et comptabilité",
-"title_ar": "",
-"org": "",
-"cities": [
-"فاس"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/2-offres-demploi-chez-safe-pack-company-a-fes-en-commerce-et-comptabilite/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement Conseil National des Droits de l’Homme 2027 (7 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط",
-"مراكش",
-"فاس",
-"وجدة",
-"بني ملال"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-conseil-national-des-droits-de-lhomme-2027-7-postes/",
-"kind": ""
-},
-{
-"type": "stage",
-"title": "Étudiants en Master: Carrefour Market et Carrefour Express recrutent des stagiaires PFE rémunérés",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/stage/etudiants-en-master-carrefour-market-et-carrefour-express-recrutent-des-stagiaires-pfe-remuneres/",
-"kind": "تدريب"
-},
-{
-"type": "emploi",
-"title": "Top Class lance une campagne de recrutement de techniciens à Tanger, Rabat et Dakhla",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط",
-"طنجة",
-"الداخلة"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/top-class-lance-une-campagne-de-recrutement-de-techniciens-a-tanger-rabat-et-dakhla/",
-"kind": ""
-},
-{
-"type": "stage",
-"title": "Projets de fin d’études: SI4MA recrute des stagiaires en cybersécurité et IA à distance",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/stage/projets-de-fin-detudes-si4ma-recrute-des-stagiaires-en-cybersecurite-et-ia-a-distance/",
-"kind": "تدريب"
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement Agence Urbaine de Khémisset 2027 (2 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-agence-urbaine-de-khemisset-2027-2-postes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "TotalEnergies et ses filiales recrutent 20 profils en CDI à Casablanca, Tanger et Rabat",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط",
-"طنجة",
-"برشيد"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/totalenergies-et-ses-filiales-recrutent-20-profils-en-cdi-a-casablanca-tanger-et-rabat/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Digital Virgo embauche un Business Marketing Analyst pour ses projets digitaux à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/digital-virgo-embauche-un-business-marketing-analyst-pour-ses-projets-digitaux-a-casablanca/",
-"kind": ""
-},
-{
-"type": "stage",
-"title": "Socimar embauche 3 stagiaires en service client et marketing digital à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/stage/socimar-embauche-3-stagiaires-en-service-client-et-marketing-digital-a-casablanca/",
-"kind": "تدريب"
-},
-{
-"type": "emploi",
-"title": "Maghreb Steel embauche 2 responsables en approvisionnement et valorisation des co-produits à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/maghreb-steel-embauche-2-responsables-en-approvisionnement-et-valorisation-des-co-produits-a-casablanca/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Liste des Convoqués Tests Psychotechniques Concours ONCF 2026 (680 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/liste-des-convoques-tests-psychotechniques-concours-oncf-2026-680-postes/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement ANEF 2026 (45 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-anef-2026-45-postes/",
-"kind": ""
-},
-{
-"type": "stage",
-"title": "Groupe Rouandi lance une campagne de recrutement de stagiaires PFE et PFA à Marrakech",
-"title_ar": "",
-"org": "",
-"cities": [
-"مراكش"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/stage/groupe-rouandi-lance-une-campagne-de-recrutement-de-stagiaires-pfe-et-pfa-a-marrakech/",
-"kind": "تدريب"
-},
-{
-"type": "emploi",
-"title": "Fondation Arrawaj recrute des Chefs d’Agence Bac+3 à Chichaoua",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-chefs-agence-chichaoua/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Fondation Arrawaj recrute des Chefs d’Agence Bac+3 à El Kelaâ des Sraghna",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-chefs-agence-el-kelaa-des-sraghna/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Fondation Arrawaj recrute des Chefs d’Agence Bac+3 à Tinghir",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-chefs-agence-tinghir/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Fondation Arrawaj recrute des Chefs d’Agence Bac+3 à Khémisset",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-chefs-agence-khemisset/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Fondation Arrawaj recrute des Chefs d’Agence Bac+3 à Salé",
-"title_ar": "",
-"org": "",
-"cities": [
-"سلا"
-],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-chefs-agence-sale/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "لوائح المدعوين لاجتياز الاختبارات الكتابية لامتحانات الكفاءة المهنية 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-17",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/alwadifa/liste-convoques-ecrit-examens-aptitude-professionnelle-2026/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "الشركة الوطنية لتسويق البذور - سوناكوس: مباريات توظيف 03 مناصب في عدة تخصصات. آخر أجل للترشيح هو 31 دجنبر 2026 و07 يناير 2027",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-31",
-"exam": null,
-"published": "2026-12-16",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23998",
-"lang": "ar"
-},
-{
 "type": "concours",
 "title": "وزارة الداخلية - إقليم الفقيه بن صالح: مباراة توظيف 01 مهندس الدولة من الدرجة الأولى. آخر أجل للترشيح هو 03 يناير 2027",
 "title_ar": "",
@@ -1404,390 +2694,6 @@
 "lang": "ar"
 },
 {
-"type": "emploi",
-"title": "OCS Groupe recrute 7 profils à Casablanca, Tanger et Marrakech en CDI",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"مراكش",
-"طنجة"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/ocs-groupe-recrute-7-profils-a-casablanca-tanger-et-marrakech-en-cdi/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "PROMAN Maroc recrute des agents de saisie en intérim à Aïn Harrouda",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/proman-maroc-recrute-des-agents-de-saisie-en-interim-a-ain-harrouda/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Offres d’emploi chez IZEMX pour des formateurs IA à Casablanca, Rabat, Tanger et Marrakech",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط",
-"مراكش",
-"طنجة"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/offres-demploi-chez-izemx-pour-des-formateurs-ia-a-casablanca-rabat-tanger-et-marrakech/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "LabelVie recrute des jeunes diplômés Bac+5 comme managers de rayon dans tout le Maroc",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/labelvie-recrute-des-jeunes-diplomes-bac5-comme-managers-de-rayon-dans-tout-le-maroc/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "G4S Maroc embauche 5 profils d’agents de sécurité anglophones à Casablanca, Rabat et Tanger",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط",
-"طنجة"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/g4s-maroc-embauche-5-profils-dagents-de-securite-anglophones-a-casablanca-rabat-et-tanger/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Maintenance Assistance Plus renforce ses équipes techniques avec 4 profils à Rabat",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/maintenance-assistance-plus-renforce-ses-equipes-techniques-avec-4-profils-a-rabat/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement SONACOS 2026 (3 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط",
-"فاس"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-sonacos-2026-3-postes-2/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "3 offres d’emploi chez Groupe ADF en maintenance industrielle à Casablanca et Nouaceur",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/3-offres-demploi-chez-groupe-adf-en-maintenance-industrielle-a-casablanca-et-nouaceur/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "BTP Consulting lance une campagne de recrutement de techniciens en irrigation au Maroc",
-"title_ar": "",
-"org": "",
-"cities": [
-"تطوان"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/btp-consulting-lance-une-campagne-de-recrutement-de-techniciens-en-irrigation-au-maroc/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Bencenter Services embauche 4 profils SAP et data expérimentés à Tanger pour ses clients",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/bencenter-services-embauche-4-profils-sap-et-data-experimentes-a-tanger-pour-ses-clients/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Ain Aouda: Amanys Pharma recrute des pharmaciens pour son site de production pharmaceutique",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/ain-aouda-amanys-pharma-recrute-des-pharmaciens-pour-son-site-de-production-pharmaceutique/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement Province de Fquih Ben Salah 2026 (4 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-province-de-fquih-ben-salah-2026-4-postes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "2 offres d’emploi IT chez BTR en support technique et réseaux à Tanger Tech",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/2-offres-demploi-it-chez-btr-en-support-technique-et-reseaux-a-tanger-tech/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Marrakech et Béni Mellal: Canal Food recrute des superviseurs commerciaux avec 3 ans d’expérience",
-"title_ar": "",
-"org": "",
-"cities": [
-"مراكش",
-"بني ملال"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/marrakech-et-beni-mellal-canal-food-recrute-des-superviseurs-commerciaux-avec-3-ans-dexperience/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Tanger: COFICAB recrute des techniciens en maintenance pour son usine de câbles automobiles",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/tanger-coficab-recrute-des-techniciens-en-maintenance-pour-son-usine-de-cables-automobiles/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "IT Sourcers juniors: Inetum recrute à Casablanca des profils de 0 à 2 ans",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/it-sourcers-juniors-inetum-recrute-a-casablanca-des-profils-de-0-a-2-ans/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Agents logistiques: Motherson recrute à Kénitra pour son site de production automobile",
-"title_ar": "",
-"org": "",
-"cities": [
-"القنيطرة"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/agents-logistiques-motherson-recrute-a-kenitra-pour-son-site-de-production-automobile/",
-"kind": ""
-},
-{
-"type": "stage",
-"title": "Postes de stagiaires PFE en comptabilité, fiscalité et conseil à pourvoir chez COJUFI à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/stage/postes-de-stagiaires-pfe-en-comptabilite-fiscalite-et-conseil-a-pourvoir-chez-cojufi-a-casablanca/",
-"kind": "تدريب"
-},
-{
-"type": "emploi",
-"title": "Gerflor recrute 2 profils en appels d’offres transport et CRM Dynamics à Mohammedia",
-"title_ar": "",
-"org": "",
-"cities": [
-"المحمدية"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/gerflor-recrute-2-profils-en-appels-doffres-transport-et-crm-dynamics-a-mohammedia/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Call Center Group Maroc recrute des commerciaux sédentaires expérimentés en télévente à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/call-center-group-maroc-recrute-des-commerciaux-sedentaires-experimentes-en-televente-a-casablanca/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Airbus Atlantic Maroc renforce ses équipes Manufacturing Engineering avec des ingénieurs méthodes à Nouaceur",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/airbus-atlantic-maroc-renforce-ses-equipes-manufacturing-engineering-avec-des-ingenieurs-methodes-a-nouaceur/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "IT Road Consulting renforce ses équipes IT avec 2 profils seniors en CDI à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/it-road-consulting-renforce-ses-equipes-it-avec-2-profils-seniors-en-cdi-a-casablanca/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Recrutement d’un(e) Responsable Magasin et Manager (Rabat)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/recrutement-responsable-magasin-manager-rabat/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Capgemini Engineering embauche 4 profils en automobile, aéronautique et automatisme à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/capgemini-engineering-embauche-4-profils-en-automobile-aeronautique-et-automatisme-a-casablanca/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Concentrix recrute 33 profils en relation client à Rabat, Casablanca, Marrakech, Agadir et Fès",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط",
-"مراكش",
-"فاس",
-"أكادير"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/concentrix-recrute-plusieurs-profils/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Fondation Arrawaj recrute des Chargés de Portefeuille et Chefs d’Agence (Tout le Maroc)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط"
-],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-plusieurs-profils-tout-le-maroc/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "dvprogram.state.gov 2027 2026 التسجيل في قرعة أمريكا",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-16",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/alwadifa/tasjil-qoraat-amrika-dv-lottery/",
-"kind": ""
-},
-{
 "type": "concours",
 "title": "جماعات ترابية: مباريات توظيف 2 ممرضي وتقنيي الصحة الدرجة الأولى، و20 تقنيي الدرجتين الثالثة والرابعة. آخر أجل هو 4، 7 يناير 2027",
 "title_ar": "",
@@ -1803,493 +2709,6 @@
 },
 {
 "type": "concours",
-"title": "Concours de Recrutement Collectivités Territoriales 2026 (28 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [
-"فاس",
-"برشيد"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-collectivites-territoriales-2026-28-postes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Aiguebelle renforce ses équipes industrielles et commerciales avec 10 profils à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/aiguebelle-renforce-ses-equipes-industrielles-et-commerciales-avec-10-profils-a-casablanca/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Liste des Convoqués aux Épreuves Orales Concours GST TTA 2026 (328 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة",
-"تطوان",
-"الحسيمة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/resultats-concours/liste-des-convoques-aux-epreuves-orales-concours-gst-tta-2026-328-postes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Pfizer renforce ses équipes qualité, logistique et HSE avec 4 profils à El Jadida",
-"title_ar": "",
-"org": "",
-"cities": [
-"الجديدة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/pfizer-renforce-ses-equipes-qualite-logistique-et-hse-avec-4-profils-a-el-jadida/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "11 offres d’emploi d’ingénieurs automobile et IT chez ALTEN Maroc à Rabat et Fès",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط",
-"فاس"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/11-offres-demploi-dingenieurs-automobile-et-it-chez-alten-maroc-a-rabat-et-fes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Jet Energy lance une campagne de recrutement de 10 profils dans le solaire à Skhirat",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/jet-energy-lance-une-campagne-de-recrutement-de-10-profils-dans-le-solaire-a-skhirat/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "LabelVie recrute 9 profils en marketing, achats et RH en CDI dans 3 villes",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/labelvie-recrute-9-profils-en-marketing-achats-et-rh-en-cdi-dans-3-villes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Yazaki lance une campagne de recrutement de 4 profils à Kénitra, Tanger et Meknès",
-"title_ar": "",
-"org": "",
-"cities": [
-"مكناس",
-"طنجة",
-"القنيطرة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/yazaki-lance-une-campagne-de-recrutement-de-4-profils-a-kenitra-tanger-et-meknes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "CGEM embauche 3 profils en relations régionales et internationales à Rabat et Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/cgem-embauche-3-profils-en-relations-regionales-et-internationales-a-rabat-et-casablanca/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement Nador West Med 2026 (1 Ingénieur et 2 Techniciens HSE)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الناظور"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-nador-west-med-2026-1-ingenieur-et-2-techniciens-hse/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "British Council lance une campagne de recrutement de 3 profils à Rabat et Témara",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط",
-"تمارة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/british-council-lance-une-campagne-de-recrutement-de-3-profils-a-rabat-et-temara/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "6 postes en IT, RH et QHSE à pourvoir chez Tractafric Equipment à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/6-postes-en-it-rh-et-qhse-a-pourvoir-chez-tractafric-equipment-a-casablanca/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Postes de conseillers commerciaux à pourvoir chez Wafasalaf dans 4 villes du Maroc",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط",
-"طنجة",
-"أكادير"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/postes-de-conseillers-commerciaux-a-pourvoir-chez-wafasalaf-dans-4-villes-du-maroc/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Société Industrielle renforce ses équipes commerciales à Nouaceur",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/societe-industrielle-renforce-ses-equipes-commerciales-a-nouaceur/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement Société Oujda Développement et Aménagement 2026 (2 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [
-"وجدة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-societe-oujda-developpement-et-amenagement-2026-2-postes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "2 postes de développeurs Symfony et VueJS confirmés à pourvoir chez BTechnologie à Rabat",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/2-postes-de-developpeurs-symfony-et-vuejs-confirmes-a-pourvoir-chez-btechnologie-a-rabat/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "KOSTAL Maroc recrute 2 profils en qualité pour son site industriel de Tanger",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/kostal-maroc-recrute-2-profils-en-qualite-pour-son-site-industriel-de-tanger/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Innoflex recrute 2 profils en production et retail à Had Soualem et Kénitra",
-"title_ar": "",
-"org": "",
-"cities": [
-"القنيطرة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/innoflex-recrute-2-profils-en-production-et-retail-a-had-soualem-et-kenitra/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement Bank Al Maghrib 2026 (6 Postes en Inclusion Financière et RSE)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-bank-al-maghrib-2026-6-postes-en-inclusion-financiere-et-rse/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Tesca renforce ses équipes qualité, maintenance et achats avec 8 profils à Tanger",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/tesca-renforce-ses-equipes-qualite-maintenance-et-achats-avec-8-profils-a-tanger/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "SEBN Maroc renforce ses équipes RH avec 3 group leaders expérimentés à Bouknadel",
-"title_ar": "",
-"org": "",
-"cities": [
-"سلا"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/sebn-maroc-renforce-ses-equipes-rh-avec-3-group-leaders-experimentes-a-bouknadel/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "3 offres d’emploi chez l’Hôpital Universitaire Privé de Marrakech en biomédical et radiologie",
-"title_ar": "",
-"org": "",
-"cities": [
-"مراكش"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/3-offres-demploi-chez-lhopital-universitaire-prive-de-marrakech-en-biomedical-et-radiologie/",
-"kind": ""
-},
-{
-"type": "stage",
-"title": "Le groupe de transport SJL embauche des stagiaires en finance et comptabilité à Tanger",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/stage/le-groupe-de-transport-sjl-embauche-des-stagiaires-en-finance-et-comptabilite-a-tanger/",
-"kind": "تدريب"
-},
-{
-"type": "emploi",
-"title": "23 offres d’emploi chez Global Sian Motors pour le service après-vente DEEPAL à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/23-offres-demploi-chez-global-sian-motors-pour-le-service-apres-vente-deepal-a-casablanca/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Oglo Nuts renforce ses équipes de vente à Casablanca, Tanger, Rabat et Nador",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط",
-"طنجة",
-"الناظور"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/oglo-nuts-renforce-ses-equipes-de-vente-a-casablanca-tanger-rabat-et-nador/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "6 offres d’emploi chez Stellantis à Kénitra en maintenance, outillage et hydraulique",
-"title_ar": "",
-"org": "",
-"cities": [
-"القنيطرة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/6-offres-demploi-chez-stellantis-a-kenitra-en-maintenance-outillage-et-hydraulique/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours Ministère de l’Aménagement du Territoire 2027 (10 Maîtres de conférences)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط",
-"مراكش",
-"فاس",
-"أكادير",
-"وجدة",
-"تطوان"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-ministere-de-lamenagement-du-territoire-2027-10-maitres-de-conferences/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement Commune Sidi Taibi 2027 (17 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [
-"القنيطرة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-commune-sidi-taibi-2027-17-postes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Groupe Vilavi recrute 2 profils en formation et administration RH à Tanger en CDI",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/groupe-vilavi-recrute-2-profils-en-formation-et-administration-rh-a-tanger-en-cdi/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Cash Plus recrute des chargés de clientèle dans 18 villes du Maroc",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط",
-"مراكش",
-"فاس",
-"مكناس",
-"القنيطرة",
-"الجديدة",
-"بني ملال",
-"العيون",
-"الحسيمة"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/cash-plus-recrute-charges-clientele/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Fondation Arrawaj recrute des Chargé(e)s de Portefeuille Bac+2 / Bac+3 à Nador",
-"title_ar": "",
-"org": "",
-"cities": [
-"الناظور"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/fondation-arrawaj-recrute-charges-portefeuille-nador/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Nouvelle Campagne de Recrutement à l’Université Euromed de Fès (UEMF)",
-"title_ar": "",
-"org": "",
-"cities": [
-"فاس"
-],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/universite-euromed-de-fes-uemf-recrute-plusieurs-profils/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "بطاقة توصيف الاختبارات الشفوية لمباريات ولوج أطر المختصين دورة دجنبر 2026",
-"title_ar": "",
-"org": "",
-"cities": [],
-"published": "2026-12-15",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/alwadifa/tawsif-oral-concours-mokhtassin-2026/",
-"kind": ""
-},
-{
-"type": "concours",
 "title": "المديرية الجهوية بجهة كلميم - واد نون: مباراة توظيف 8 أطباء عامون، 4 صيادلة و6 جراحي أسنان من الدرجة الأولى. آخر أجل للترشيح هو 04 يناير 2027",
 "title_ar": "",
 "org": "",
@@ -2301,300 +2720,6 @@
 "source": "alwadifa-maroc.com",
 "url": "https://alwadifa-maroc.com/offre/show/id/23983",
 "lang": "ar"
-},
-{
-"type": "emploi",
-"title": "Aramex lance une campagne de recrutement de 3 profils commerciaux à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/aramex-lance-une-campagne-de-recrutement-de-3-profils-commerciaux-a-casablanca/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "3 offres d’emploi chez RMA à Casablanca en comptabilité, pilotage commercial et contrôle interne",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/3-offres-demploi-chez-rma-a-casablanca-en-comptabilite-pilotage-commercial-et-controle-interne/",
-"kind": ""
-},
-{
-"type": "stage",
-"title": "Postes de stagiaires pré-embauche en comptabilité à pourvoir chez Upsilon Consulting à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/stage/postes-de-stagiaires-pre-embauche-en-comptabilite-a-pourvoir-chez-upsilon-consulting-a-casablanca/",
-"kind": "تدريب"
-},
-{
-"type": "emploi",
-"title": "Postes de chefs de projet SI et organisation bancaire à pourvoir chez Bank Assafa",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/postes-de-chefs-de-projet-si-et-organisation-bancaire-a-pourvoir-chez-bank-assafa/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "FEV North Africa recrute 9 profils en ingénierie automobile, en CDI et en stage PFE",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/fev-north-africa-recrute-9-profils-en-ingenierie-automobile-en-cdi-et-en-stage-pfe/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "La Centrale Automobile Chérifienne (CAC) recrute à Casablanca: 9 postes en IT, finance, commerce et après-vente",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/la-centrale-automobile-cherifienne-cac-recrute-a-casablanca-9-postes-en-it-finance-commerce-et-apres-vente/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "L’AIDSMO recrute 2 spécialistes en géologie, mines et intelligence artificielle à Rabat",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/laidsmo-recrute-2-specialistes-en-geologie-mines-et-intelligence-artificielle-a-rabat/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "GIDNA lance une campagne de recrutement de 12 profils en travaux, études et achats BTP",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/gidna-lance-une-campagne-de-recrutement-de-12-profils-en-travaux-etudes-et-achats-btp/",
-"kind": ""
-},
-{
-"type": "concours",
-"title": "Concours de Recrutement Ministère de la Santé 2027 (715 Postes)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط",
-"مراكش",
-"فاس",
-"أكادير",
-"وجدة",
-"تطوان",
-"بني ملال",
-"العيون",
-"الداخلة"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-ministere-de-la-sante-2027-686-postes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "OGS (Bank of Africa) renforce ses équipes avec des profils Bac+2 à Bac+5",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/ogs-bank-of-africa-renforce-ses-equipes-avec-des-profils-bac2-a-bac5/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Le CMI renforce ses équipes monétique et data avec 7 profils à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/le-cmi-renforce-ses-equipes-monetique-et-data-avec-7-profils-a-casablanca/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Accuracy recrute à Casablanca: Manager et Senior Associate en Conseil en Stratégie (CDI)",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/accuracy-recrute-a-casablanca-manager-et-senior-associate-en-conseil-en-strategie-cdi/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "AuditCloud Maroc recrute des comptables Bac+3 maîtrisant le CGNC à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/auditcloud-maroc-recrute-des-comptables-bac3-maitrisant-le-cgnc-a-casablanca/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Zine Capital Invest recrute 2 profils: Digital Manager et Responsable Trade Marketing à Casablanca",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/zine-capital-invest-recrute-2-profils-digital-manager-et-responsable-trade-marketing-a-casablanca/",
-"kind": ""
-},
-{
-"type": "stage",
-"title": "Tronico Atlas recrute des stagiaires rémunérés en qualité, maintenance et HSE à Tanger",
-"title_ar": "",
-"org": "",
-"cities": [
-"طنجة"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/stage/tronico-atlas-recrute-des-stagiaires-remuneres-en-qualite-maintenance-et-hse-a-tanger/",
-"kind": "تدريب"
-},
-{
-"type": "emploi",
-"title": "L’ANAPEC embauche 230 agents d’accueil, secrétaires médicales et agents administratifs hospitaliers en CDD",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط",
-"الناظور"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/lanapec-embauche-230-agents-daccueil-secretaires-medicales-et-agents-administratifs-hospitaliers-en-cdd/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Société de Construction Routière renforce ses équipes BTP à Salé avec 4 profils expérimentés",
-"title_ar": "",
-"org": "",
-"cities": [
-"الرباط",
-"سلا"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/societe-de-construction-routiere-renforce-ses-equipes-btp-a-sale-avec-4-profils-experimentes/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Akdital recrute des profils paramédicaux pour renforcer ses équipes de soins à Khouribga",
-"title_ar": "",
-"org": "",
-"cities": [
-"خريبكة"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/akdital-recrute-des-profils-paramedicaux-pour-renforcer-ses-equipes-de-soins-a-khouribga/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "SEWS Maroc embauche des opérateurs maintenance débutants en électromécanique sur son site de Kénitra Assam",
-"title_ar": "",
-"org": "",
-"cities": [
-"القنيطرة"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/sews-maroc-embauche-des-operateurs-maintenance-debutants-en-electromecanique-sur-son-site-de-kenitra-assam/",
-"kind": ""
-},
-{
-"type": "emploi",
-"title": "Top Class lance une campagne de recrutement de 3 profils en maintenance et vente",
-"title_ar": "",
-"org": "",
-"cities": [
-"الدار البيضاء",
-"الرباط",
-"مراكش",
-"طنجة"
-],
-"published": "2026-12-14",
-"deadline": null,
-"source": "dreamjob.ma",
-"url": "https://www.dreamjob.ma/emploi/top-class-lance-une-campagne-de-recrutement-de-3-profils-en-maintenance-et-vente/",
-"kind": ""
 },
 {
 "type": "concours",
@@ -2640,20 +2765,6 @@
 },
 {
 "type": "concours",
-"title": "جماعات ترابية: مباريات توظيف 2 مهندسا دولة، 16 تقني الدرجة الثالثة و33 تقني الدرجة الرابعة. آخر أجل هو 25 و31 دجنبر 2026 و7 يناير 2027",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-31",
-"exam": null,
-"published": "2026-12-10",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23967",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "جماعات ترابية: مباريات توظيف 3 مهندسي الدولة من الدرجة الأولى، 1 ممرض من الدرجة الأولى، 25 تقنيا من الدرجة الثالثة و18 تقنيا من الدرجة الرابعة. آخر أج",
 "title_ar": "",
 "org": "",
@@ -2668,20 +2779,6 @@
 },
 {
 "type": "concours",
-"title": "جماعات إقليم بولمان: مباريات توظيف 1 ممرض، 1 تقني الدرجة الثالثة و28 تقني الدرجة الرابعة. آخر أجل هو 21، 23،30 و31 دجنبر 2026 و 8 يناير 2027",
-"title_ar": "",
-"org": "",
-"cities": [],
-"posts": null,
-"deadline": "2026-12-31",
-"exam": null,
-"published": "2026-12-08",
-"source": "alwadifa-maroc.com",
-"url": "https://alwadifa-maroc.com/offre/show/id/23953",
-"lang": "ar"
-},
-{
-"type": "concours",
 "title": "Technicien de 3ème grade - Echelle 9",
 "title_ar": "تقني من الدرجة الثالثة - السلم 9",
 "org": "Ministère de la Santé et de la Protection sociale",
@@ -2691,18 +2788,6 @@
 "exam": "2027-03-07",
 "source": "emploi-public.ma",
 "url": "https://www.emploi-public.ma/fr/concours/details/91221b77-0392-49e0-8e6c-b1ca9bb70b9e"
-},
-{
-"type": "concours",
-"title": "Administrateur 2ème grade - Echelle 11",
-"title_ar": "متصرف من الدرجة الثانية - السلم 11",
-"org": "Ministère de la Santé et de la Protection sociale",
-"cities": [],
-"posts": 100,
-"deadline": "2026-12-31",
-"exam": "2027-01-17",
-"source": "emploi-public.ma",
-"url": "https://www.emploi-public.ma/fr/concours/details/452b86be-aaab-4f8d-aa06-cf054908b8ca"
 },
 {
 "type": "concours",
